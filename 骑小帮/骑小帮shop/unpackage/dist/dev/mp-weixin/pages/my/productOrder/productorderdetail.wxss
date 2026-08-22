@@ -1,0 +1,254 @@
+
+.title.data-v-a81601cb {
+	width: 100vw;
+	display: flex;
+	align-items: center;
+	text-align: center;
+	justify-content: center;
+	position: relative;
+	font-weight: bold;
+	font-size: 36rpx;
+	color: #333333;
+}
+.title .goback.data-v-a81601cb {
+	position: absolute;
+	top: 50%;
+	left: 2vw;
+	transform: translate(0, -50%);
+}
+.content.data-v-a81601cb{
+	/* padding: 24rpx; */
+}
+.fahuoxinxi.data-v-a81601cb{
+	padding: 25rpx 25rpx 0 25rpx;
+}
+.top.data-v-a81601cb{
+	padding: 20rpx 0;
+	border-bottom: 20rpx solid #f0f0f0;
+}
+.top .addr.data-v-a81601cb{
+	margin-left: 15rpx;
+	display: flex;
+	align-items: center;
+	font-size: 24rpx;
+	font-weight: 500;
+}
+.top .addr image.data-v-a81601cb{
+	width: 60rpx;
+	height: 64rpx;
+	margin-right: 15rpx;
+}
+.top .addr view.data-v-a81601cb{
+	color: #333333;
+	font-size: 24rpx;
+	font-weight: 500;
+	word-break: break-all;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+.goods_info.data-v-a81601cb,.fahuo.data-v-a81601cb{
+	width: 100%;
+	background-color: #fff;
+	border-bottom: 20rpx solid #f0f0f0;
+	padding: 25rpx;
+	box-sizing: border-box;
+}
+.goods_info .shopname.data-v-a81601cb{
+	color: #333333;
+	font-weight: 500;
+	font-size: 36rpx;
+	margin-bottom: 15rpx;
+}
+.goods_info .center.data-v-a81601cb {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 15rpx;
+}
+.goods_info .center .left.data-v-a81601cb {
+	width: 150rpx;
+	height: 150rpx;
+	border-radius: 20rpx;
+	margin-right: 20rpx;
+}
+.goods_info .center .left image.data-v-a81601cb {
+	width: 150rpx;
+	height: 150rpx;
+	border-radius: 20rpx;
+}
+.goods_info .center .right.data-v-a81601cb {
+	height: 150rpx;
+	width: 530rpx;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+.goods_info .center .right .title.data-v-a81601cb,
+.goods_info .center .right .guige.data-v-a81601cb,
+.goods_info .center .right .bottom.data-v-a81601cb {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.goods_info .center .right .title.data-v-a81601cb {
+	color: #333333;
+	font-weight: 500;
+	font-size: 30rpx;
+	width: 100%;
+}
+.goods_info .center .right .title .goods_name.data-v-a81601cb {
+	width: 375rpx;
+	text-align: left;
+	word-break: break-all;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 1;
+}
+.goods_info .center .right .guige.data-v-a81601cb {
+	font-size: 24rpx;
+	color: #b5b9bc;
+}
+.goods_info .bottom.data-v-a81601cb {
+	font-size: 30rpx;
+	color: #333333;
+	font-weight: 500;
+}
+.shou-zhi.data-v-a81601cb {
+	padding: 10rpx 15rpx;
+	color: #F3AC40;
+	background-color: rgba(243, 172, 64, 0.2);
+	text-align: center;
+	border-radius: 10rpx;
+}
+.fa-item.data-v-a81601cb{
+	padding: 15rpx 30rpx;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	/* height: 60rpx; */
+}
+.fa-item .text.data-v-a81601cb{
+	color: #333;
+	font-size: 30rpx;
+	width: 250rpx;
+}
+.fa-item view.data-v-a81601cb{
+	font-size: 30rpx;
+	color: #333;
+}
+.picker-field.data-v-a81601cb{
+	display: flex;
+	align-items: center;
+}
+.picker-field text.data-v-a81601cb{
+	margin-right: 10rpx;
+	font-size: 30rpx;
+}
+.surefa.data-v-a81601cb{
+	/* padding: 15rpx 10rpx; */
+	width: 500rpx;
+	height: 80rpx;
+	text-align: center;
+	background-color: #F3AC40;
+	color: #fff;
+	box-sizing: border-box;
+	border-radius: 40rpx;
+	line-height: 80rpx;
+	margin: auto;
+	margin-top: 20rpx;
+}
+input.data-v-a81601cb{
+	font-size: 30rpx;
+	color: #333;
+	text-align: right;
+}
+.quorzhi.data-v-a81601cb{
+	display: flex;
+	align-items: center;
+}
+.shou-zhi.data-v-a81601cb {
+	padding: 10rpx 15rpx;
+	color: #F3AC40;
+	background-color: rgba(243, 172, 64, 0.2);
+	text-align: center;
+	border-radius: 10rpx;
+}
+.quxiaoorder.data-v-a81601cb{
+	margin-right: 15rpx;
+}
+.baoxiu-fa.data-v-a81601cb{
+	display: block !important;
+}
+.baoxiu-fa .baoxiu-title.data-v-a81601cb{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 15rpx 0rpx;
+}
+.baoxiu-fa .baoxiu-title .right.data-v-a81601cb{
+	color: #f3ac40;
+	display: flex;
+	align-items: center;
+}
+.baoxiu-fa .baoxiu-title .right text.data-v-a81601cb{
+	color: #f3ac40;
+	width: auto;
+	margin-right: 8rpx;
+}
+.item-header.data-v-a81601cb,.baoxiu-time.data-v-a81601cb{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.baoxiuname.data-v-a81601cb{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 20rpx;
+}
+.item-header.data-v-a81601cb{
+	font-weight: 700;
+	padding: 15rpx 0;
+}
+.baoxiu-time.data-v-a81601cb{
+}
+.baoxiu-time text.data-v-a81601cb{
+	margin: 0 10rpx;
+}
+.picker.data-v-a81601cb{
+	display: flex;
+	align-items: center;
+}
+.baoxiu-item.data-v-a81601cb{
+	margin: 15rpx;
+	margin-bottom: 25rpx;
+	background-color: #f9fafb;
+	border-radius: 20rpx;
+	font-size: 24rpx;
+}
+.baoxiuxiangmu.data-v-a81601cb{
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08); /* 阴影效果 */
+}
+.baoxiuxiangmu-have text.data-v-a81601cb{
+	display: block;
+	margin-bottom: 20rpx;
+}
+.baoxiuxiangmu-have.data-v-a81601cb{
+	display: block;
+}
+.baoxiu-content.data-v-a81601cb{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.baoxiu-content view.data-v-a81601cb{
+	margin-bottom: 15rpx;
+}
+.ziqu.data-v-a81601cb{
+	font-size: 30rpx;
+}

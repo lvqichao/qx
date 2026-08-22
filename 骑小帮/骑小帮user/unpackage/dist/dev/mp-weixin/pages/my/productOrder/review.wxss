@@ -1,0 +1,74 @@
+
+.container{
+	min-height: 100vh;
+	background-color: #f6f6f6;
+}
+.top{
+	background-color: #fff;
+	padding: 24rpx;
+}
+.cont{
+	background-color: #F8F8F8;
+	border-radius: 16rpx;
+	padding: 24rpx;
+}
+.textarea{
+	width: 100%;
+	min-height: 180rpx;
+	font-size: 32rpx;
+	line-height: 48rpx;
+	color: #333;
+	white-space: pre-wrap;
+}
+.review-tools{
+	display: flex;
+	align-items: center;
+	margin-top: 20rpx;
+}
+.tool-btn{
+	padding: 8rpx 20rpx;
+	border-radius: 999rpx;
+	background: rgba(243, 172, 64, 0.12);
+	font-size: 26rpx;
+	color: #F3AC40;
+	margin-right: 16rpx;
+}
+.content-count{
+	margin-left: auto;
+	font-size: 24rpx;
+	color: #999;
+}
+.emoji-panel{
+	display: flex;
+	flex-wrap: wrap;
+	padding-top: 20rpx;
+}
+.emoji-item{
+	font-size: 40rpx;
+	line-height: 52rpx;
+	margin-right: 18rpx;
+	margin-bottom: 18rpx;
+}
+.rate{
+	margin: 24rpx 0;
+	display: flex;
+	align-items: center;
+}
+.rate text{
+	margin-right: 10rpx;
+	font-size: 36rpx;
+	color: #333;
+}
+.submit{
+	margin: 24rpx;
+	padding: 15rpx 0;
+	text-align: center;
+	background-color: #F3AC40;
+	color: #fff;
+	border-radius: 10rpx;
+}
+.area-3 label{
+	display: flex;
+	color: #9d9d9d;
+	margin-left: 24rpx;
+}

@@ -1,0 +1,1 @@
+"use strict";exports.pollRequest=function(t,l,e,n){let c=null,a=!1;const r=async()=>{if(!a){a=!0;try{const l=await t();l&&"200"==l.code&&e(l)}catch(l){n&&n(l)}finally{a=!1}}};return r(),c=setInterval(r,l),()=>{c&&(clearInterval(c),c=null)}};

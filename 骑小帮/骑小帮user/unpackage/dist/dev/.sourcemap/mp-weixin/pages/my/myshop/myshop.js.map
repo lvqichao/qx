@@ -1,0 +1,1 @@
+{"version":3,"file":"myshop.js","sources":["pages/my/myshop/myshop.vue?type=page"],"sourcesContent":["import MiniProgramPage from '/Applications/EServer/www/localhost/qx/骑小帮/骑小帮user/pages/my/myshop/myshop.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;;;AACA,GAAG,WAAW,eAAe;"}

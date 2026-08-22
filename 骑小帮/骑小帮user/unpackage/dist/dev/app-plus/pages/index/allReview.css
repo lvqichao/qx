@@ -1,0 +1,141 @@
+
+.total .top[data-v-05085d82]{
+	width: 21.4375rem;
+	height: 1.875rem;
+	display: flex;
+	justify-content: space-between;
+	margin: 1rem 0;
+	/* padding: 0 32rpx; */
+}
+.total  .top .left[data-v-05085d82]{
+	font-weight: bold;
+	font-size: 1rem;
+	color: #333333;
+	line-height: 1rem;
+	display: flex;
+	align-items: center;
+}
+.total .top .left[data-v-05085d82]::before{
+	content: "";
+	display: inline-block; /* 确保伪元素以块级元素形式渲染 */
+	width: 0;
+	height: 0.75rem;
+	border-radius: 0.3125rem;
+	border: 0.25rem solid #F3AC40;
+	background-color: #F3AC40;
+	margin-right: 0.5rem;
+}
+.total .top .right[data-v-05085d82]{
+	display: flex;
+	align-items: center;
+	font-size: 0.75rem;
+	color: #999999;
+	line-height: 0.75rem;
+	text-align: center;
+}
+.total .top .right uni-image[data-v-05085d82]{
+	width: 1.25rem;
+	height: 1.25rem;
+}
+.eval-contents[data-v-05085d82]{
+	padding: 0 0.75rem;
+	background-color: #fff;
+	box-sizing: border-box;
+	border-radius: 0.75rem;
+	margin-bottom: 1.25rem;
+}
+.eval-item[data-v-05085d82]{
+	width: 100%;
+	padding-bottom: 0.75rem;
+	border-bottom: 1px solid rgba(0,0,0,0.1);
+	position: relative;
+}
+.eval-item .rate-time[data-v-05085d82]{
+	position: absolute;
+	top: 0.75rem;
+	right: 0.75rem;
+	font-size: 0.625rem;
+	color: #999999;
+	letter-spacing: 0.0625rem;
+}
+.eval-item .first[data-v-05085d82]{
+	display: flex;
+	align-items: center;
+}
+.eval-item .first .touxiang[data-v-05085d82]{
+	width: 2.25rem;
+	height: 2.25rem;
+	border-radius: 50%;
+	margin-right: 0.75rem;
+	padding: 0.75rem 0;
+}
+.eval-item .first-right[data-v-05085d82]{
+	height: 2.25rem;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-evenly;
+}
+.eval-item .first .name[data-v-05085d82]{
+	font-weight: bold;
+	font-size: 0.875rem;
+	color: #333333;
+}
+.eval-item .first .rate[data-v-05085d82]{
+	display: flex;
+	align-items: center;
+	font-weight: bold;
+	font-size: 0.625rem;
+	color: #FF8634;
+}
+.eval-item .first .rate uni-image[data-v-05085d82]{
+	width: 0.625rem;
+	height: 0.625rem;
+	margin-right: 0.125rem;
+}
+.eval-item .two[data-v-05085d82]{
+	padding-left: 3rem;
+}
+.eval-item .two .rate-content[data-v-05085d82]{
+	font-size: 0.875rem;
+	color: #333333;
+	margin: 0.75rem 0;
+}
+.eval-item .two .images[data-v-05085d82]{
+	display: flex;
+	align-items: center;
+}
+.eval-item .two .images uni-image[data-v-05085d82]{
+	width: 5.46875rem;
+	height: 5.1875rem;
+}
+/* 选择第1, 4, 7...等（即每三个元素中的第一个） */
+.eval-item .two .images uni-image[data-v-05085d82]:nth-child(3n+1){
+	border-radius: 0.75rem 0 0 0.75rem;
+}
+/* 选择第3, 6, 9...等（即每三个元素中的第三个） */
+.eval-item .two .images uni-image[data-v-05085d82]:nth-child(3n) {
+   border-radius: 0 0.75rem 0.75rem 0;
+}
+.eval-contents .look-all[data-v-05085d82]{
+	height: 2.75rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 0.75rem;
+	color: #999999;
+}
+.eval-contents .look-all uni-image[data-v-05085d82]{
+	width: 1.25rem;
+	height: 1.25rem;
+}
+.yuyue-button[data-v-05085d82]{
+	width: 21.4375rem;
+	height: 2.875rem;
+	background: #F3AC40;
+	border-radius: 6.25rem 6.25rem 6.25rem 6.25rem;
+	font-weight: bold;
+	font-size: 1rem;
+	color: #FFFFFF;
+	line-height: 2.875rem;
+	margin-bottom: 2.625rem;
+}	       

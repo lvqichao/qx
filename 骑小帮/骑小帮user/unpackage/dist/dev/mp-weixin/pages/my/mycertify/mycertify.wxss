@@ -1,0 +1,86 @@
+
+.container.data-v-67ca1e7c {
+  width: 750rpx;
+  background: #f6f6f6;
+  padding: 16rpx 0;
+}
+.info.data-v-67ca1e7c {
+  width: 100%;
+  margin-top: 16rpx;
+  background-color: #fff;
+}
+.section.data-v-67ca1e7c {
+  height: 104rpx;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  /* justify-content: space-between; */
+  padding: 0 24rpx;
+  box-sizing: border-box;
+}
+.section-title.data-v-67ca1e7c {
+  display: block;
+  font-size: 28rpx;
+  color: #333333;
+  width: 200rpx;
+}
+.shen-zheng.data-v-67ca1e7c,
+.shen-fan.data-v-67ca1e7c {
+  width: 686rpx;
+  height: 440rpx;
+  background: #ffffff;
+  border-radius: 24rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 24rpx 32rpx;
+}
+.shen-zheng image.data-v-67ca1e7c,
+.shen-fan image.data-v-67ca1e7c {
+  width: 504rpx;
+  height: 300rpx;
+}
+.button.data-v-67ca1e7c {
+  width: 504rpx;
+  height: 300rpx;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.shen-zheng .label.data-v-67ca1e7c,
+.shen-fan .label.data-v-67ca1e7c {
+  font-size: 24rpx;
+  color: #333333;
+  margin-top: 16rpx;
+}
+.uploaded-image.data-v-67ca1e7c {
+  width: 504rpx;
+  height: 300rpx;
+ position: absolute;
+  top: 0;
+  left: 5px;
+  /* z-index: -1; */
+  opacity: 0;
+}
+.uploaded-image.z-op.data-v-67ca1e7c {
+  opacity: 1;
+}
+.lijixiadan.data-v-67ca1e7c {
+  width: 686rpx;
+  height: 92rpx;
+  background: #f3ac40;
+  border-radius: 200rpx;
+  margin-top: 64rpx;
+  font-weight: bold;
+  font-size: 32rpx;
+  color: #ffffff;
+  text-align: center;
+  line-height: 92rpx;
+  margin-left: 34rpx;
+}
+input.data-v-67ca1e7c{
+	font-size: 28rpx;
+	color: #333;
+}

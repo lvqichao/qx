@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "添加车辆",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "up-icon": "../../../uni_modules/uview-plus/components/u-icon/u-icon",
+    "up-upload": "../../../uni_modules/uview-plus/components/u-upload/u-upload"
+  }
+}

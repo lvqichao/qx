@@ -1,0 +1,181 @@
+
+.container.data-v-692539e9 {
+  min-height: 100vh;
+  position: relative;
+  background-color:  #F2F4F5;
+  box-sizing: border-box;
+}
+.content.data-v-692539e9{
+	padding: 32rpx;
+	font-size: 30rpx;
+}
+.title.data-v-692539e9{
+	width: 100vw;
+	display: flex;
+	align-items: center;
+	text-align: center;
+	justify-content: center;
+	position: relative;
+	font-weight: bold;
+	font-size: 36rpx;
+	color: #333333;
+}
+.title .goback.data-v-692539e9{
+	position: absolute;
+	top: 50%;
+	left: 2vw;
+	transform: translate(0,-50%);
+}
+.item-bai.data-v-692539e9{
+	background-color: #fff;
+	border-radius: 24rpx;
+	padding: 20rpx 20rpx;
+	font-size: 28rpx;
+	color: #333;
+	margin-bottom: 24rpx;
+	box-sizing: border-box;
+}
+.state.data-v-692539e9{
+	display: flex;
+	align-items: center;
+	padding: 24rpx 0;
+	/* border-bottom: 1px solid rgba(0,0,0,0.1); */
+}
+.myjia.data-v-692539e9{
+	display: flex;
+	align-items: center;
+	border-bottom: 1px solid rgba(0,0,0,0.1);
+	padding: 28rpx 0;
+}
+.myjia text.data-v-692539e9{
+	display: block;
+	width: 190rpx;
+}
+.myjia .price.data-v-692539e9{
+	font-weight: 700;
+}
+.dingjia.data-v-692539e9{
+	border-bottom-color: transparent;
+}
+.dingjia .price.data-v-692539e9{
+	 color: #F3AC40;
+}
+.state-one.data-v-692539e9{
+	padding-bottom: 20rpx;
+}
+.state text.data-v-692539e9{
+	color: #000;
+	font-size: 40rpx;
+	margin-left: 15rpx;
+	font-weight: 700;
+}
+.isjiajia.data-v-692539e9{
+	display: flex;
+	align-items: center;
+	border-top: 1px solid rgba(0,0,0,0.1);
+}
+.isjiajia text.data-v-692539e9{
+	color: #3994f4;
+	margin-top: 10rpx;
+	font-weight: 700;
+}
+.service.data-v-692539e9,.leixing.data-v-692539e9,.default.data-v-692539e9,.place.data-v-692539e9,.time.data-v-692539e9{
+	display: flex;
+	align-items: center;
+	border-bottom: 1px solid rgba(0,0,0,0.1);
+	padding: 28rpx 0;
+}
+.time.data-v-692539e9{
+	border-bottom-color: transparent;
+}
+.service text.data-v-692539e9,.leixing text.data-v-692539e9,.default text.data-v-692539e9,.place text.data-v-692539e9,.time text.data-v-692539e9{
+	display: block;
+	width: 150rpx;
+	margin-right: 15rpx;
+}
+.myplace.data-v-692539e9{
+	width: 500rpx;
+	word-break: break-all;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+.def-img.data-v-692539e9{
+	display: block;
+	margin-bottom: 20rpx;
+}
+.imgs .default-imgs.data-v-692539e9{
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr; /* 固定三列 */
+	grid-template-rows: auto; /* 行高根据内容自动调整 */
+}
+.imgs image.data-v-692539e9{
+	width: 220rpx;
+	height: 220rpx;
+}
+.julime.data-v-692539e9{
+	margin-left: 70rpx;
+}
+.tel.data-v-692539e9{
+	margin-left: 40rpx;
+}
+.shop-info.data-v-692539e9{
+	display: flex;
+	align-items: center;
+}
+.shop-info .left.data-v-692539e9{
+	margin-right: 20rpx;
+}
+.shop-info .left image.data-v-692539e9{
+	width: 120rpx;
+	height: 120rpx;
+	border-radius: 50%;
+}
+.shop-info .right.data-v-692539e9{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 120rpx;
+	width: 500rpx;
+}
+.item-bai.shop-info .yuyueor.data-v-692539e9{
+	justify-content: center;
+}
+.shop-info .right .top.data-v-692539e9,.shop-info .right .bottom.data-v-692539e9{
+	display: flex;
+	align-items: start;
+	justify-content: space-between;
+}
+.shop-img.data-v-692539e9{
+	width: 40rpx;
+	height: 40rpx;
+}
+.shop-phone.data-v-692539e9{
+	width: 60rpx;
+	height: 60rpx;
+}
+.dingjia .fei.data-v-692539e9{
+	display: flex;
+	align-items: center;
+}
+.btn.data-v-692539e9{
+	width: 686rpx;
+	height: 92rpx;
+	background: #F3AC40;
+	border-radius: 200rpx 200rpx 200rpx 200rpx;
+	font-weight: bold;
+	font-size: 32rpx;
+	color: #FFFFFF;
+	line-height: 92rpx;
+	text-align: center;
+	margin-top:50rpx ;
+}
+.btn.data-v-692539e9:last-child{
+	margin-top: 30rpx;
+}
+input.data-v-692539e9{
+	border-bottom: 1px solid rgba(0,0,0,0.1);
+	/* text-align: center; */
+}

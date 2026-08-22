@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "选择地址",
+  "usingComponents": {
+    "up-input": "../../uni_modules/uview-plus/components/u-input/u-input"
+  }
+}

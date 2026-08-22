@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "发布优惠券",
+  "usingComponents": {
+    "up-datetime-picker": "../../../uni_modules/uview-plus/components/u-datetime-picker/u-datetime-picker"
+  }
+}

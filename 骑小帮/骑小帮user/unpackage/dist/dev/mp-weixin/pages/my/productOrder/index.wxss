@@ -1,0 +1,108 @@
+
+.title.data-v-71f9284c {
+	width: 100vw;
+	display: flex;
+	align-items: center;
+	text-align: center;
+	justify-content: center;
+	position: relative;
+	font-weight: bold;
+	font-size: 36rpx;
+	color: #333333;
+}
+.title .goback.data-v-71f9284c {
+	position: absolute;
+	top: 50%;
+	left: 2vw;
+	transform: translate(0, -50%);
+}
+.content.data-v-71f9284c {
+	/* padding: 0 24rpx; */
+}
+.order-item.data-v-71f9284c {
+	width: 100%;
+	background-color: #fff;
+	border-bottom: 20rpx solid #f0f0f0;
+	padding: 30rpx;
+	box-sizing: border-box;
+}
+.order-item .top.data-v-71f9284c,
+.order-item .center.data-v-71f9284c {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 15rpx;
+}
+.order-item .top .left.data-v-71f9284c {
+	color: #333333;
+	font-weight: 500;
+	font-size: 36rpx;
+}
+.order-item .top .right.data-v-71f9284c {
+	color: #F3AC40;
+	font-size: 30rpx;
+}
+.order-item .center .left.data-v-71f9284c {
+	width: 150rpx;
+	height: 150rpx;
+	border-radius: 20rpx;
+	margin-right: 20rpx;
+}
+.order-item .center .left image.data-v-71f9284c {
+	width: 150rpx;
+	height: 150rpx;
+	border-radius: 20rpx;
+}
+.order-item .center .right.data-v-71f9284c {
+	height: 150rpx;
+	width: 530rpx;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+.order-item .center .right .title.data-v-71f9284c,
+.order-item .center .right .guige.data-v-71f9284c,
+.order-item .center .right .bottom.data-v-71f9284c {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.order-item .center .right .title.data-v-71f9284c {
+	color: #333333;
+	font-weight: 500;
+	font-size: 30rpx;
+	width: 100%;
+}
+.order-item .center .right .title .goods_name.data-v-71f9284c {
+	width: 375rpx;
+	text-align: left;
+	word-break: break-all;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 1;
+}
+.order-item .center .right .guige.data-v-71f9284c {
+	font-size: 24rpx;
+	color: #b5b9bc;
+}
+.order-item .bottom.data-v-71f9284c {
+	font-size: 30rpx;
+	color: #333333;
+	font-weight: 500;
+}
+.shou-zhi.data-v-71f9284c {
+	padding: 10rpx 15rpx;
+	color: #F3AC40;
+	background-color: rgba(243, 172, 64, 0.2);
+	text-align: center;
+	border-radius: 10rpx;
+}
+.quorzhi.data-v-71f9284c{
+	display: flex;
+	align-items: center;
+}
+.quxiaoorder.data-v-71f9284c{
+	margin-right: 15rpx;
+}

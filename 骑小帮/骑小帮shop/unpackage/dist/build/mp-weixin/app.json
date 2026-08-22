@@ -1,0 +1,119 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/login/index",
+    "pages/login/loginpage",
+    "pages/login/accountlogin",
+    "pages/login/getnewpsd",
+    "pages/login/changephone",
+    "pages/login/userregister",
+    "pages/my/index",
+    "pages/my/myinfo",
+    "pages/my/myjifen",
+    "pages/my/order/order",
+    "pages/my/qianbao/qianbao",
+    "pages/my/publish/index",
+    "pages/my/publish/zhaopublish",
+    "pages/my/publish/zhaopindetails",
+    "pages/my/publish/addjoblist",
+    "pages/my/publish/zupublish",
+    "pages/my/publish/addchelist",
+    "pages/my/mycheku/index",
+    "pages/my/mycheku/addche",
+    "pages/my/shangjiaruzhu",
+    "pages/my/address/index",
+    "pages/my/address/addaddress",
+    "pages/help/index",
+    "pages/help/helped",
+    "pages/index/yuyueshangmen",
+    "pages/index/shangjiaDetail",
+    "pages/index/yuyueorder",
+    "pages/index/jingshop",
+    "pages/index/goodsdetails",
+    "pages/index/zucheservice",
+    "pages/index/linggonghome",
+    "pages/publish/publish",
+    "pages/news/news",
+    "pages/index/morejob",
+    "pages/index/tijiaoorder/tijiaoorder",
+    "pages/my/jieorder/jieorder",
+    "pages/my/jieorder/orderdetail",
+    "pages/index/productdetails",
+    "pages/my/myshop/index",
+    "pages/my/myshop/addproduct",
+    "pages/my/myset/index",
+    "pages/my/myset/changePhone",
+    "pages/my/myset/changepassword",
+    "pages/my/productOrder/index",
+    "pages/my/productOrder/productorderdetail",
+    "pages/index/chooseaddress",
+    "pages/my/zhaopinlist",
+    "pages/index/allpinpai",
+    "pages/index/singlepinpai",
+    "pages/index/allgoods",
+    "pages/login/servicexieyi",
+    "pages/login/yinsizhengce",
+    "pages/login/hetong",
+    "pages/my/myshop/addcoupon",
+    "pages/my/myshop/redpacket",
+    "pages/my/myshop/addredpacket",
+    "pages/index/allReview"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#999",
+    "selectedColor": "#333",
+    "list": [
+      {
+        "text": "首页",
+        "pagePath": "pages/index/index",
+        "iconPath": "static/images/index.png",
+        "selectedIconPath": "static/images/index-ed.png"
+      },
+      {
+        "text": "发布",
+        "pagePath": "pages/publish/publish",
+        "iconPath": "static/images/help.png",
+        "selectedIconPath": "static/images/help-ed.png"
+      },
+      {
+        "text": "接单",
+        "pagePath": "pages/help/helped",
+        "iconPath": "static/images/publish.png",
+        "selectedIconPath": "static/images/publish.png"
+      },
+      {
+        "text": "消息",
+        "pagePath": "pages/news/news",
+        "iconPath": "static/images/info.png",
+        "selectedIconPath": "static/images/news-ed.png"
+      },
+      {
+        "text": "我的",
+        "pagePath": "pages/my/index",
+        "iconPath": "static/images/my.png",
+        "selectedIconPath": "static/images/my-ed.png"
+      }
+    ]
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "开启定位权限"
+    }
+  },
+  "requiredPrivateInfos": [
+    "getLocation",
+    "onLocationChange",
+    "startLocationUpdate"
+  ],
+  "lazyCodeLoading": "requiredComponents",
+  "requiredBackgroundModes": [
+    "audio"
+  ],
+  "usingComponents": {}
+}

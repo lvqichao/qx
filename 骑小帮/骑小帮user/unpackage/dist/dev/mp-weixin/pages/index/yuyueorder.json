@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "预约订单",
+  "usingComponents": {
+    "up-datetime-picker": "../../uni_modules/uview-plus/components/u-datetime-picker/u-datetime-picker",
+    "up-upload": "../../uni_modules/uview-plus/components/u-upload/u-upload"
+  }
+}

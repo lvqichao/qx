@@ -1,0 +1,127 @@
+
+.container.data-v-ed83a386{
+	width: 750rpx;
+	min-height: 100vh; 
+	background-color: #F6F6F6;
+	box-sizing: border-box;
+	position: relative;
+	padding-bottom: 50px;
+}
+.top-bar.data-v-ed83a386{
+	background-color: #fff;
+}
+.titles.data-v-ed83a386{
+	width: 100vw;
+	display: flex;
+	align-items: center;
+	text-align: center;
+	justify-content: center;
+	position: relative;
+	font-weight: bold;
+	font-size: 36rpx;
+	color: #333333;
+}
+.titles .goback.data-v-ed83a386{
+	position: absolute;
+	top: 50%;
+	left: 2vw;
+	transform: translate(0,-50%);
+}
+.all-rec.data-v-ed83a386{
+	padding: 24rpx 32rpx;
+}
+.add-che.data-v-ed83a386{
+	width: 686rpx;
+	height: 92rpx;
+	background: #F3AC40;
+	border-radius: 200rpx 200rpx 200rpx 200rpx;
+	font-weight: bold;
+	font-size: 32rpx;
+	color: #FFFFFF;
+	line-height: 92rpx;
+	text-align: center;
+	margin: auto;
+	margin-top: 0rpx;
+	margin-bottom: 40rpx;
+}
+.add-che image.data-v-ed83a386{
+	width: 48rpx;
+	height: 48rpx;
+}
+.company.data-v-ed83a386{
+	width: 686rpx;
+	background: #FFFFFF;
+	border-radius: 24rpx 24rpx 24rpx 24rpx;
+	padding: 24rpx;
+	box-sizing: border-box;
+	margin-bottom: 24rpx;
+}
+.company .first.data-v-ed83a386,.zhao-text.data-v-ed83a386,.biaoqian.data-v-ed83a386,.daogangcity.data-v-ed83a386{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 15rpx;
+}
+.company .first .title.data-v-ed83a386{
+	font-weight: bold;
+	font-size: 36rpx;
+	color: #333333;
+	width: 480rpx;
+	text-overflow: ellipsis;
+	overflow:hidden;
+	white-space:nowrap;
+}
+.company .first .salary.data-v-ed83a386{
+	font-weight: bold;
+	font-size: 32rpx;
+	color: #F3AC40;
+}
+.zhao-text.data-v-ed83a386{
+	font-size: 24rpx;
+	color: #333;
+	margin-top: 10rpx;
+	word-break: break-all;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+.company .name.data-v-ed83a386{
+	font-weight: bold;
+	font-size: 28rpx;
+	color: #666666;
+	margin-bottom:32rpx
+}
+.zhao-text.data-v-ed83a386,.biaoqian.data-v-ed83a386,.daogangcity.data-v-ed83a386{
+	font-size: 30rpx;
+	color:#333;
+}
+.daogangcity .time.data-v-ed83a386{
+	width: 60%;
+}
+.daogangcity .city.data-v-ed83a386{
+	width: 40%;
+	text-align: right;
+}
+.daogangcity view.data-v-ed83a386{
+	word-break: break-all;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 1;
+}
+.company .bottom.data-v-ed83a386{
+	padding-top: 20rpx;
+	border-top: 1rpx solid rgba(0,0,0,0.1);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-size: 24rpx;
+	color: #333333;
+}
+.company .right.data-v-ed83a386{
+	font-size: 28rpx;
+	color: #666666;
+}

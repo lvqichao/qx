@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "添加收货地址",
+  "navigationBarBackgroundColor": "#fff",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "up-icon": "../../../uni_modules/uview-plus/components/u-icon/u-icon",
+    "c-city": "../../../uni_modules/c-city/components/c-city/c-city",
+    "up-switch": "../../../uni_modules/uview-plus/components/u-switch/u-switch"
+  }
+}

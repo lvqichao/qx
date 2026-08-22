@@ -1,0 +1,76 @@
+
+.container.data-v-dd59a324{
+	width: 750rpx;
+	padding: 32rpx;
+	min-height: 100vh;
+	box-sizing: border-box;
+}
+.form-item.data-v-dd59a324 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 50rpx 0;
+}
+.label.data-v-dd59a324{
+	font-size: 28rpx;
+	color: #333333;
+	width:170rpx ;
+	margin-right: 64rpx;
+}
+.form-item.text.data-v-dd59a324{
+	display: block;
+}
+.form-item.text .text-content.data-v-dd59a324{
+	display: block;
+	margin-bottom: 24rpx;
+}
+.form-item.text textarea.data-v-dd59a324{
+	 font-size: 28rpx;
+	 width: 620rpx;
+	 height: 200rpx;
+}
+.chooseedu.data-v-dd59a324{
+	font-size: 28rpx;
+	color: #999999;
+	font-weight: 500;
+}
+.arrive-time.data-v-dd59a324{
+	width: 425rpx;
+}
+.picker-field.data-v-dd59a324{
+	display: flex;
+	justify-content:flex-end;
+	align-items: center;
+}
+.picker-field text.data-v-dd59a324{
+	font-size: 28rpx;
+	color: #999999;
+}
+.picker-field image.data-v-dd59a324{
+	width: 40rpx;
+	height: 40rpx;
+}
+.change.data-v-dd59a324{
+   font-size: 28rpx;
+   text-align: right;
+   width: 450rpx;
+}
+.textarea.data-v-dd59a324{
+	color: #333;
+	font-size: 28rpx;
+}
+.submit-button.data-v-dd59a324 {
+  width: 638rpx;
+  height: 92rpx;
+  line-height: 92rpx;
+  background: #F3AC40;
+  border-radius: 200rpx 200rpx 200rpx 200rpx;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 32rpx;
+  color: #FFFFFF;
+  margin: auto;
+  margin-top: 30rpx;
+  margin-bottom: 100rpx;
+  text-align: center;
+}

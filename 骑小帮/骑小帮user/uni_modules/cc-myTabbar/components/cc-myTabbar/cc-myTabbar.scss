@@ -1,0 +1,43 @@
+/* 主要颜色 */
+$base: #333; // 基础颜色
+.page-total{
+		position: fixed;
+		left: 0;
+		bottom: 0;
+		width: 100%;
+		z-index: 100;
+		// height: 100rpx;
+	}
+	.tab-list{
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		width: 100%;
+		height: 120rpx;
+		padding-bottom: 10px;
+		box-sizing: border-box;
+		background-color: #fff;
+		.list{
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			width: 20%;
+			height: 120rpx;
+			image{
+				width: 48rpx;
+				height: 48rpx;
+				background-color: white;
+				
+				
+			}
+			text{
+				color: #999;
+				font-size: 24rpx;
+				margin-top: 10rpx;
+			}
+			.action{
+				color: $base;
+			}
+		}
+	}

@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "发布招聘详情",
+  "usingComponents": {
+    "up-upload": "../../../uni_modules/uview-plus/components/u-upload/u-upload"
+  }
+}

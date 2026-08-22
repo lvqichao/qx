@@ -1,0 +1,199 @@
+
+.container.data-v-34941f5a{
+	width: 750rpx;
+	/* height: 100vh; */
+	padding: 32rpx;
+	background: #F6F6F6;
+}
+.head.data-v-34941f5a{
+	width: 686rpx;
+	height: 378rpx;
+	background-color: #fff;
+	padding: 24rpx;
+	border-radius: 24rpx;
+	margin-bottom: 24rpx;
+	box-sizing: border-box;
+	margin-bottom: 16rpx;
+}
+.shangjia-top.data-v-34941f5a{
+	display: flex;
+	position: relative;
+	/* border-bottom: 1px solid rgba(0,0,0,0.1); */
+}
+.shangjia-top .left image.data-v-34941f5a{
+	width: 136rpx;
+	height:136rpx;
+	margin-right:16rpx;
+	border-radius: 20rpx;
+}
+.shangjia-top .right.data-v-34941f5a{
+	display: flex;
+	flex-direction: column;
+	align-items: start;
+}
+.shangjia-top .right .title.data-v-34941f5a{
+	font-weight: bold;
+	font-size: 32rpx;
+	color: #333333;
+	line-height: 38rpx;
+}
+.shangjia-top .right .pingjia.data-v-34941f5a{
+	font-size: 24rpx;
+	line-height: 24rpx;
+	display: flex;
+	align-items: center;
+	color: #999999;
+	margin: 10rpx 0 10rpx 0;
+}
+.shangjia-top .right .pingjia image.data-v-34941f5a{
+	width: 28rpx;
+	height: 28rpx;
+	margin-right: 8rpx;
+}
+.shangjia-top .right .pingjia text.data-v-34941f5a{
+	font-weight: bold;
+	font-size: 24rpx;
+	color: #FF8634;
+	line-height: 28rpx;
+	margin-right: 24rpx;
+}
+.shangjia-top .right .service.data-v-34941f5a{
+	display: flex;
+	width: 480rpx;
+	align-items: center;
+	justify-content: space-between;
+}
+.shangjia-top .right .service .left.data-v-34941f5a{
+	display: flex;
+	flex-wrap: wrap;
+	height: 30rpx;
+}
+.shangjia-top .right .service .left view.data-v-34941f5a{
+	padding: 0 10rpx;
+	font-weight: 500;
+	font-size: 24rpx;
+	line-height: 34rpx;
+	text-align: center;
+	border-radius: 8rpx;
+	margin-right: 8rpx;
+	margin-bottom: 8rpx;
+}
+.time.data-v-34941f5a{
+	padding: 22rpx 0;
+	font-size: 24rpx;
+	color: #333333;
+	display: flex;
+	align-items: center;
+	border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+.time .ying-t.data-v-34941f5a{
+	margin-right: 72rpx;
+}
+.location.data-v-34941f5a{
+	width: 100%;
+	height: 122rpx;
+	font-size: 24rpx;
+	color: #333333;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-top: 10rpx;
+	box-sizing: border-box;
+}
+.location .left .loca.data-v-34941f5a{
+	display: flex;
+	align-items: center;
+}
+.location .left .loca image.data-v-34941f5a{
+	width: 28rpx;
+	height: 28rpx;
+	margin-right: 4rpx;
+}
+.location .left .loca text.data-v-34941f5a{
+	width: 425rpx;
+	word-break: break-all;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+.location .juli.data-v-34941f5a{
+	font-size: 24rpx;
+	color: #999999;
+	margin-top: 16rpx;
+}
+.location .right.data-v-34941f5a{
+	display: flex;
+	align-items: center;
+}
+.location .right .dao.data-v-34941f5a{
+	margin-right: 32rpx;
+	font-size: 20rpx;
+	color: #333333;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.location .right image.data-v-34941f5a{
+	width: 48rpx;
+	height: 48rpx;
+}
+.yuyue-form.data-v-34941f5a{
+	width: 686rpx;
+	padding: 24rpx;
+	background: #FFFFFF;
+	border-radius: 24rpx 24rpx 24rpx 24rpx;
+	box-sizing: border-box;
+}
+.form-item.data-v-34941f5a{
+	margin: 10px 0 ;
+	/* margin: 24rpx 0; */
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.form-item .label.data-v-34941f5a{
+	font-size: 28rpx;
+	color: #333333;
+}
+.picker.data-v-34941f5a{
+	display: flex;
+	align-items: center;
+	font-size: 28rpx;
+	color: #999999;
+}
+.picker image.data-v-34941f5a{
+	width: 40rpx;
+	height: 40rpx;
+}
+input.data-v-34941f5a{
+	text-align: right;
+	font-size: 28rpx;
+	color: #333;
+	width: 400rpx;
+}
+textarea.data-v-34941f5a{
+	font-size: 28rpx;
+	color: #333;
+}
+.shangchuan.data-v-34941f5a{
+	margin-bottom: 24rpx;
+	display: block;
+}
+.up-img.data-v-34941f5a{
+	display: block;
+}
+.submit-order.data-v-34941f5a{
+	width: 686rpx;
+	height: 92rpx;
+	background: #F3AC40;
+	border-radius: 200rpx 200rpx 200rpx 200rpx;
+	font-weight: bold;
+	font-size: 32rpx;
+	color: #FFFFFF;
+	line-height: 92rpx;
+	text-align: center;
+	margin-left: 0;
+	margin-top: 30rpx;
+}

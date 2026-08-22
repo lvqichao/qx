@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "我的认证",
+  "navigationBarBackgroundColor": "#FFFFFF",
+  "usingComponents": {
+    "up-upload": "../../../uni_modules/uview-plus/components/u-upload/u-upload"
+  }
+}

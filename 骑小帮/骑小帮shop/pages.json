@@ -1,0 +1,534 @@
+{
+	"easycom": {
+			"autoscan": true,
+			// 注意一定要放在custom里，否则无效，https://ask.dcloud.net.cn/question/131175
+			"custom": {
+				"^u--(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+				"^up-(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+		    "^u-([^-].*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue"
+			}
+		},
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true ,// 开启下拉刷新
+				"backgroundColor": "#f5f5f5",  // 可选：设置背景颜色
+				"backgroundTextStyle": "dark"   // 可选：设置文字样式（dark 或 light）
+			}
+		},
+		{
+			"path" : "pages/login/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "登录首页",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/login/loginpage",
+			"style" : 
+			{
+				"navigationBarTitleText" : "登录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/login/accountlogin",
+			"style" : 
+			{
+				"navigationBarTitleText" : "账号登录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/login/getnewpsd",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/login/changephone",
+			"style" : 
+			{
+				"navigationBarTitleText" : "修改手机号"
+			}
+		},
+		{
+			"path" : "pages/login/userregister",
+			"style" : 
+			{
+				"navigationBarTitleText" : "商家注册",
+				"navigationStyle": "custom",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path" : "pages/my/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "我的",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/myinfo",
+			"style" : 
+			{
+				"navigationBarTitleText" : "个人信息",
+				"navigationStyle": "custom"	
+			}
+		},
+		{
+			"path" : "pages/my/myjifen",
+			"style" : 
+			{
+				"navigationBarTitleText" : "我的积分",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/order/order",
+			"style" : 
+			{
+				"navigationBarTitleText" : "我的订单",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/qianbao/qianbao",
+			"style" : 
+			{
+				"navigationBarTitleText" : "提现",
+				"navigationStyle": "custom"
+			}
+		},
+		// {
+		// 	"path" : "pages/my/publish/mypublish",
+		// 	"style" : 
+		// 	{
+		// 		"navigationBarTitleText" : "我的发布",
+		// 		"navigationStyle": "custom"
+		// 	}
+		// },
+		{
+			"path" : "pages/my/publish/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "我的发布",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/publish/zhaopublish",
+			"style" : 
+			{
+				"navigationBarTitleText" : "招聘发布",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/publish/zhaopindetails",
+			"style" : 
+			{
+				"navigationBarTitleText" : "招聘详情",
+				"navigationBarBackgroundColor": "#fff"
+			}
+		},
+		{
+			"path" : "pages/my/publish/addjoblist",
+			"style" : 
+			{
+				"navigationBarTitleText" : "发布招聘详情"
+			}
+		},
+		{
+			"path" : "pages/my/publish/zupublish",
+			"style" : 
+			{
+				"navigationBarTitleText" : "租车发布",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/publish/addchelist",
+			"style" : 
+			{
+				"navigationBarTitleText" : "发布租车信息",
+				"navigationBarBackgroundColor": "#FFFFFF"
+			}
+		},
+		{
+			"path" : "pages/my/mycheku/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "我的车库",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/mycheku/addche",
+			"style" : 
+			{
+				"navigationBarTitleText" : "添加车辆",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/shangjiaruzhu",
+			"style" : 
+			{
+				"navigationBarTitleText" : "商家认证",
+				"navigationBarBackgroundColor": "#fff"
+			}
+		},
+		{
+			"path" : "pages/my/address/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "收货地址",
+				"navigationBarBackgroundColor": "#fff",
+				"navigationStyle": "custom"	
+			}
+		},
+		{
+			"path" : "pages/my/address/addaddress",
+			"style" : 
+			{
+				"navigationBarTitleText" : "添加收货地址",
+				"navigationBarBackgroundColor": "#fff",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/help/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "抢单大厅",
+				"navigationStyle": "custom"	
+			}
+		},
+		{
+			"path" : "pages/help/helped",
+			"style" : 
+			{
+				"navigationBarTitleText" : "请求救援",
+				"navigationStyle": "custom"	
+			}
+		},
+		{
+			"path" : "pages/index/yuyueshangmen",
+			"style" : 
+			{
+				"navigationBarTitleText" : "附近商家",
+				"navigationBarBackgroundColor": "#FFFFFF", 
+				"navigationBarTextStyle": "black" 
+			}
+		},
+		{
+			"path" : "pages/index/shangjiaDetail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "商家详情",
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"navigationBarTextStyle": "black" 
+			}
+		},
+		{
+			"path" : "pages/index/yuyueorder",
+			"style" : 
+			{
+				"navigationBarTitleText" : "预约订单"
+			}
+		},
+		{
+			"path" : "pages/index/jingshop",
+			"style" : 
+			{
+				"navigationBarTitleText" : "精选商城",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/index/goodsdetails",
+			"style" : 
+			{
+				"navigationBarTitleText" : "商品详情",
+				"navigationBarBackgroundColor": "#F5F5F7",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/index/zucheservice",
+			"style" : 
+			{
+				"navigationBarTitleText" : "租车服务",
+				"navigationBarBackgroundColor": "#fff"
+			}
+		},
+		{
+			"path" : "pages/index/linggonghome",
+			"style" : 
+			{
+				"navigationBarTitleText" : "零工之家",
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"navigationBarTextStyle": "black" 
+			}
+		},
+		{
+			"path" : "pages/publish/publish",
+			"style" : 
+			{
+				"navigationBarTitleText" : "发布",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/news/news",
+			"style" : 
+			{
+				"navigationBarTitleText" : "消息",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/index/morejob",
+			"style" : 
+			{
+				"navigationBarTitleText" : "更多职位",
+				"navigationBarBackgroundColor": "#fff"
+			}
+		},
+		{
+			"path" : "pages/index/tijiaoorder/tijiaoorder",
+			"style" : 
+			{
+				"navigationBarTitleText" : "提交订单",
+				"navigationBarBackgroundColor": "#fff",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/jieorder/jieorder",
+			"style" : 
+			{
+				"navigationBarTitleText" : "接单大厅",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/jieorder/orderdetail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "接单",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/index/productdetails",
+			"style" : 
+			{
+				"navigationBarTitleText" : "商品详情",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/myshop/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "我的商店",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/myshop/addproduct",
+			"style" : 
+			{
+				"navigationBarTitleText" : "新增商品",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/myset/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "设置",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/myset/changePhone",
+			"style" : 
+			{
+				"navigationBarTitleText" : "更换手机号"
+			}
+		},
+		{
+			"path" : "pages/my/myset/changepassword",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/my/productOrder/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "商品订单",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/productOrder/productorderdetail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "订单详情",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/index/chooseaddress",
+			"style" : 
+			{
+				"navigationBarTitleText" : "地图定位",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/zhaopinlist",
+			"style" : 
+			{
+				"navigationBarTitleText" : "招聘申请详情"
+			}
+		},
+		{
+			"path" : "pages/index/allpinpai",
+			"style" : 
+			{
+				"navigationBarTitleText" : "全部品牌",
+				"navigationBarBackgroundColor": "#FFFFFF"
+			}
+		},
+		{
+			"path" : "pages/index/singlepinpai",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+			
+		},
+		{
+			"path" : "pages/index/allgoods",
+			"style" : 
+			{
+				"navigationBarTitleText" : "全部商品"
+			}
+		},
+		{
+			"path" : "pages/login/servicexieyi",
+			"style" : 
+			{
+				"navigationBarTitleText" : "用户服务协议",
+				"navigationBarBackgroundColor": "#FFFFFF"
+			}
+		},
+		{
+			"path" : "pages/login/yinsizhengce",
+			"style" : 
+			{
+				"navigationBarTitleText" : "隐私政策",
+				"navigationBarBackgroundColor": "#FFFFFF"
+			}
+		},
+		{
+			"path" : "pages/login/hetong",
+			"style" : 
+			{
+				"navigationBarTitleText" : "骑小帮商家入驻合作协议 "
+			}
+		},
+		{
+			"path" : "pages/my/myshop/addcoupon",
+			"style" : 
+			{
+				"navigationBarTitleText" : "发布优惠券"
+			}
+		},
+		{
+			"path" : "pages/my/myshop/redpacket",
+			"style" : 
+			{
+				"navigationBarTitleText" : "我的红包",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/my/myshop/addredpacket",
+			"style" : 
+			{
+				"navigationBarTitleText" : "发布红包"
+			}
+		},
+		{
+			"path" : "pages/index/allReview",
+			"style" : 
+			{
+				"navigationBarTitleText" : "评价"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+			"color":"#999",
+			"selectedColor": "#333",
+			// 设置中间的按钮
+			// "midButton": {
+			// 	"backgroundImage": "static/logo.png",
+			// 	"width": "80px",
+			// 	"height": "80px"
+			// },
+			"list": [
+				{
+					"text": "首页",
+					"pagePath": "pages/index/index",
+					"iconPath": "static/images/index.png",
+					"selectedIconPath": "static/images/index-ed.png"
+				},
+				{
+					"text": "发布",
+					"pagePath": "pages/publish/publish",
+					"iconPath": "static/images/help.png",
+					"selectedIconPath": "static/images/help-ed.png"
+					
+				},
+				{
+					"text": "接单",
+					"pagePath": "pages/help/helped",
+					"iconPath": "static/images/publish.png",
+					"selectedIconPath": "static/images/publish.png"
+				},
+				{
+					"text": "消息",
+					"pagePath": "pages/news/news",
+					"iconPath": "static/images/info.png",
+					"selectedIconPath": "static/images/news-ed.png"
+				},
+				{
+					"text": "我的",
+					"pagePath": "pages/my/index",
+					"iconPath": "static/images/my.png",
+					"selectedIconPath": "static/images/my-ed.png"
+				}
+			]
+		},
+	"uniIdRouter": {}
+}

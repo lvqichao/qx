@@ -1,0 +1,56 @@
+
+.container[data-v-63ee6c3f]{
+	width: 23.4375rem;
+	height: 100vh;
+	background-color: #F6F6F6 ;
+	padding: 0.75rem 1rem;
+	box-sizing: border-box;
+}
+.jobs[data-v-63ee6c3f]{
+	width: 100%;
+	background-color: #fff;
+	padding:0 1rem;
+	box-sizing: border-box;
+}
+.job-item[data-v-63ee6c3f]{
+	/* height: 164rpx; */
+	border-bottom: 1px solid rgba(0,0,0,0.1);
+	padding: 0.75rem 0;
+	box-sizing: border-box;
+}
+.jobs .job-item[data-v-63ee6c3f]:last-child{
+	border-bottom: 0px solid rgba(0,0,0,0.1);
+}
+.job-item .top[data-v-63ee6c3f]{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-weight: bold;
+	font-size: 1rem;
+	color: #F3AC40;
+	margin-bottom: 0.9375rem;
+}
+.job-item .top .title[data-v-63ee6c3f]{
+	font-weight: bold;
+	font-size: 1.125rem;
+	color: #333333;
+}
+.job-item .bottom[data-v-63ee6c3f]{
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+}
+.job-item .bottom uni-text[data-v-63ee6c3f]{
+	display: block;
+	padding: 0 0.375rem;
+	text-align: center;
+	height: 1.0625rem;
+	background: rgba(153,153,153,0.1);
+	border-radius: 0.25rem 0.25rem 0.25rem 0.25rem;
+	font-weight: 500;
+	font-size: 0.75rem;
+	color: #999999;
+	margin-right: 0.5rem;
+	margin-bottom: 0.625rem;
+}
+

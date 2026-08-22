@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "骑小帮商家入驻合作协议 ",
+  "usingComponents": {
+    "up-input": "../../uni_modules/uview-plus/components/u-input/u-input"
+  }
+}

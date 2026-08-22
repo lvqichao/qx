@@ -1,0 +1,1 @@
+"use strict";exports.apiKey="c25c3a2aba342bc3289194efdc37a8f7",exports.base={req:{baseUrl:"/api/",mapUrl:"https://www.xymybb.cn/api/"}},exports.baseimage="http://img.xymybb.cn/",exports.baseimg="https://www.xymybb.cn/baseimages";

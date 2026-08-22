@@ -1,0 +1,31 @@
+
+.container[data-v-d8646435]{
+	width: 100vw;
+	padding: 1rem 0.625rem;
+	box-sizing: border-box;
+	font-size: 0.75rem;
+	/* color: #333; */
+}
+.con-title[data-v-d8646435]{
+	font-size: 1.3125rem;
+	font-weight: bold;
+	text-align: center;
+	margin-bottom: 1rem;
+}
+.update[data-v-d8646435]{
+	margin-bottom: 0.9375rem;
+}
+.title-one[data-v-d8646435]{
+	font-size: 0.9375rem;
+	font-weight: bold;
+	margin: 0.5625rem 0;
+}
+.title-two[data-v-d8646435]{
+	font-size: 0.8125rem;
+	font-weight: bold;
+	margin: 0.5625rem 0;
+}
+.cont[data-v-d8646435]{
+	line-height: 1.65625rem;
+	/* text-indent: 2rem; */
+}

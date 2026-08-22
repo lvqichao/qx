@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "发布租车信息",
+  "navigationBarBackgroundColor": "#FFFFFF",
+  "usingComponents": {
+    "up-select": "../../../uni_modules/uview-plus/components/u-select/u-select",
+    "up-input": "../../../uni_modules/uview-plus/components/u-input/u-input",
+    "up-upload": "../../../uni_modules/uview-plus/components/u-upload/u-upload"
+  }
+}

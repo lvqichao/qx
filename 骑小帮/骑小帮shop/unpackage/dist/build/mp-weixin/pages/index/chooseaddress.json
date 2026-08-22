@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "地图定位",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "up-input": "../../uni_modules/uview-plus/components/u-input/u-input"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "发表真实评价",
+  "usingComponents": {
+    "up-rate": "../../../uni_modules/uview-plus/components/u-rate/u-rate",
+    "up-checkbox": "../../../uni_modules/uview-plus/components/u-checkbox/u-checkbox"
+  }
+}

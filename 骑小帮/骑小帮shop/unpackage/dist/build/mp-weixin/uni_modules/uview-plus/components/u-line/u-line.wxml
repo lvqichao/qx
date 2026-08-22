@@ -1,0 +1,1 @@
+<view style="{{a + ';' + (virtualHostStyle || '')}}" class="{{['u-line', 'data-v-e76fbe42', virtualHostClass]}}" hidden="{{virtualHostHidden || false}}" id="{{b}}"></view>

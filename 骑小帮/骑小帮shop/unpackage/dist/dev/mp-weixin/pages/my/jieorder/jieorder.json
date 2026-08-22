@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "接单大厅",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "up-icon": "../../../uni_modules/uview-plus/components/u-icon/u-icon",
+    "up-modal": "../../../uni_modules/uview-plus/components/u-modal/u-modal"
+  }
+}

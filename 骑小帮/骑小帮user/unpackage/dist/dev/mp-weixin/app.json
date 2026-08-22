@@ -1,0 +1,105 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/login/index",
+    "pages/login/loginpage",
+    "pages/login/getnewpsd",
+    "pages/login/changephone",
+    "pages/login/userregister",
+    "pages/my/index",
+    "pages/my/myinfo",
+    "pages/my/myjifen",
+    "pages/my/order/order",
+    "pages/my/publish/index",
+    "pages/my/publish/zhaopublish",
+    "pages/my/publish/zhaopindetails",
+    "pages/my/publish/addjoblist",
+    "pages/my/publish/zupublish",
+    "pages/my/publish/addchelist",
+    "pages/my/mycheku/index",
+    "pages/my/mycheku/addche",
+    "pages/my/address/index",
+    "pages/my/address/addaddress",
+    "pages/help/index",
+    "pages/help/helped",
+    "pages/index/yuyueshangmen",
+    "pages/index/shangjiaDetail",
+    "pages/index/yuyueorder",
+    "pages/index/jingshop",
+    "pages/index/goodsdetails",
+    "pages/index/zucheservice",
+    "pages/index/linggonghome",
+    "pages/publish/publish",
+    "pages/news/news",
+    "pages/index/morejob",
+    "pages/index/tijiaoorder/tijiaoorder",
+    "pages/my/mycertify/mycertify",
+    "pages/my/order/orderdetail",
+    "pages/index/productdetails",
+    "pages/my/myshop/myshop",
+    "pages/my/myshop/index",
+    "pages/my/myset/index",
+    "pages/my/myset/changepassword",
+    "pages/my/myset/changePhone",
+    "pages/my/productOrder/index",
+    "pages/my/productOrder/productorderdetail",
+    "pages/publish/chooseaddress",
+    "pages/my/zhaopinlist",
+    "pages/index/allpinpai",
+    "pages/index/singlepinpai",
+    "pages/index/allgoods",
+    "pages/login/servicexieyi",
+    "pages/login/yinsizhengce",
+    "pages/my/productOrder/review",
+    "pages/index/allReview",
+    "pages/index/coupon",
+    "pages/index/redpacket",
+    "pages/my/redpacket/redpacket"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "骑小帮",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#999",
+    "selectedColor": "#333",
+    "list": [
+      {
+        "text": "首页",
+        "pagePath": "pages/index/index",
+        "iconPath": "static/images/index.png",
+        "selectedIconPath": "static/images/index-ed.png"
+      },
+      {
+        "text": "救援",
+        "pagePath": "pages/help/index",
+        "iconPath": "static/images/publish.png",
+        "selectedIconPath": "static/images/publish.png"
+      },
+      {
+        "text": "消息",
+        "pagePath": "pages/news/news",
+        "iconPath": "static/images/info.png",
+        "selectedIconPath": "static/images/news-ed.png"
+      },
+      {
+        "text": "我的",
+        "pagePath": "pages/my/index",
+        "iconPath": "static/images/my.png",
+        "selectedIconPath": "static/images/my-ed.png"
+      }
+    ]
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "用于获取您当前的位置，展示附近商家和救援订单位置"
+    }
+  },
+  "requiredPrivateInfos": [
+    "getLocation"
+  ],
+  "lazyCodeLoading": "requiredComponents",
+  "usingComponents": {}
+}

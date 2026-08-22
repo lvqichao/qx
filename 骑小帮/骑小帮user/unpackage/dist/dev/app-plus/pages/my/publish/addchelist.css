@@ -1,0 +1,759 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.u-empty[data-v-ac70166d],
+.u-empty__wrap[data-v-ac70166d],
+.u-tabs[data-v-ac70166d],
+.u-tabs__wrapper[data-v-ac70166d],
+.u-tabs__wrapper__scroll-view-wrapper[data-v-ac70166d],
+.u-tabs__wrapper__scroll-view[data-v-ac70166d],
+.u-tabs__wrapper__nav[data-v-ac70166d],
+.u-tabs__wrapper__nav__line[data-v-ac70166d],
+.up-empty[data-v-ac70166d],
+.up-empty__wrap[data-v-ac70166d],
+.up-tabs[data-v-ac70166d],
+.up-tabs__wrapper[data-v-ac70166d],
+.up-tabs__wrapper__scroll-view-wrapper[data-v-ac70166d],
+.up-tabs__wrapper__scroll-view[data-v-ac70166d],
+.up-tabs__wrapper__nav[data-v-ac70166d],
+.up-tabs__wrapper__nav__line[data-v-ac70166d] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+@font-face {
+  font-family: "uicon-iconfont";
+  src: url("https://at.alicdn.com/t/font_2225171_8kdcwk4po24.ttf") format("truetype");
+}
+.u-icon[data-v-ac70166d] {
+  display: flex;
+  align-items: center;
+}
+.u-icon--left[data-v-ac70166d] {
+  flex-direction: row-reverse;
+  align-items: center;
+}
+.u-icon--right[data-v-ac70166d] {
+  flex-direction: row;
+  align-items: center;
+}
+.u-icon--top[data-v-ac70166d] {
+  flex-direction: column-reverse;
+  justify-content: center;
+}
+.u-icon--bottom[data-v-ac70166d] {
+  flex-direction: column;
+  justify-content: center;
+}
+.u-icon__icon[data-v-ac70166d] {
+  font-family: uicon-iconfont;
+  position: relative;
+
+  display: flex;
+
+  flex-direction: row;
+  align-items: center;
+}
+.u-icon__icon--primary[data-v-ac70166d] {
+  color: #3c9cff;
+}
+.u-icon__icon--success[data-v-ac70166d] {
+  color: #5ac725;
+}
+.u-icon__icon--error[data-v-ac70166d] {
+  color: #f56c6c;
+}
+.u-icon__icon--warning[data-v-ac70166d] {
+  color: #f9ae3d;
+}
+.u-icon__icon--info[data-v-ac70166d] {
+  color: #909399;
+}
+.u-icon__img[data-v-ac70166d] {
+  height: auto;
+  will-change: transform;
+}
+.u-icon__label[data-v-ac70166d] {
+  line-height: 1;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.u-select__content[data-v-791c325c] {
+  position: relative;
+}
+.u-select__content .u-select__label[data-v-791c325c] {
+  display: flex;
+}
+.u-select__content .u-select__text[data-v-791c325c] {
+  margin-right: 2px;
+}
+.u-select__content .u-select__options[data-v-791c325c] {
+  min-width: 100px;
+  box-sizing: border-box;
+  border-radius: 4px;
+  border: 1px solid #f1f1f1;
+  background-color: #fff;
+  position: absolute;
+  top: 20px;
+  left: 0;
+}
+.u-select__content .u-select__options .u-select__options_item[data-v-791c325c] {
+  padding: 10px 12px;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+}
+.u-select__content .u-select__options .u-select__options_item[data-v-791c325c]:hover {
+  background-color: #f7f7f7;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.u-empty[data-v-df79975b],
+.u-empty__wrap[data-v-df79975b],
+.u-tabs[data-v-df79975b],
+.u-tabs__wrapper[data-v-df79975b],
+.u-tabs__wrapper__scroll-view-wrapper[data-v-df79975b],
+.u-tabs__wrapper__scroll-view[data-v-df79975b],
+.u-tabs__wrapper__nav[data-v-df79975b],
+.u-tabs__wrapper__nav__line[data-v-df79975b],
+.up-empty[data-v-df79975b],
+.up-empty__wrap[data-v-df79975b],
+.up-tabs[data-v-df79975b],
+.up-tabs__wrapper[data-v-df79975b],
+.up-tabs__wrapper__scroll-view-wrapper[data-v-df79975b],
+.up-tabs__wrapper__scroll-view[data-v-df79975b],
+.up-tabs__wrapper__nav[data-v-df79975b],
+.up-tabs__wrapper__nav__line[data-v-df79975b] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+.u-input[data-v-df79975b] {
+
+  display: flex;
+
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+}
+.u-input--radius[data-v-df79975b], .u-input--square[data-v-df79975b] {
+  border-radius: 4px;
+}
+.u-input--no-radius[data-v-df79975b] {
+  border-radius: 0;
+}
+.u-input--circle[data-v-df79975b] {
+  border-radius: 100px;
+}
+.u-input__content[data-v-df79975b] {
+  flex: 1;
+
+  display: flex;
+
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.u-input__content__field-wrapper[data-v-df79975b] {
+  position: relative;
+
+  display: flex;
+
+  flex-direction: row;
+  margin: 0;
+  flex: 1;
+}
+.u-input__content__field-wrapper__field[data-v-df79975b] {
+  line-height: 26px;
+  text-align: left;
+  color: #303133;
+  height: 24px;
+  font-size: 15px;
+  flex: 1;
+}
+.u-input__content__clear[data-v-df79975b] {
+  width: 20px;
+  height: 20px;
+  border-radius: 100px;
+  background-color: #c6c7cb;
+
+  display: flex;
+
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  transform: scale(0.82);
+  margin-left: 4px;
+}
+.u-input__content__subfix-icon[data-v-df79975b] {
+  margin-left: 4px;
+}
+.u-input__content__prefix-icon[data-v-df79975b] {
+  margin-right: 4px;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.u-empty[data-v-2af81691],
+.u-empty__wrap[data-v-2af81691],
+.u-tabs[data-v-2af81691],
+.u-tabs__wrapper[data-v-2af81691],
+.u-tabs__wrapper__scroll-view-wrapper[data-v-2af81691],
+.u-tabs__wrapper__scroll-view[data-v-2af81691],
+.u-tabs__wrapper__nav[data-v-2af81691],
+.u-tabs__wrapper__nav__line[data-v-2af81691],
+.up-empty[data-v-2af81691],
+.up-empty__wrap[data-v-2af81691],
+.up-tabs[data-v-2af81691],
+.up-tabs__wrapper[data-v-2af81691],
+.up-tabs__wrapper__scroll-view-wrapper[data-v-2af81691],
+.up-tabs__wrapper__scroll-view[data-v-2af81691],
+.up-tabs__wrapper__nav[data-v-2af81691],
+.up-tabs__wrapper__nav__line[data-v-2af81691] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+.u-loading-icon[data-v-2af81691] {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  color: #c8c9cc;
+}
+.u-loading-icon__text[data-v-2af81691] {
+  margin-left: 4px;
+  color: #606266;
+  font-size: 14px;
+  line-height: 20px;
+}
+.u-loading-icon__spinner[data-v-2af81691] {
+  width: 30px;
+  height: 30px;
+  position: relative;
+  box-sizing: border-box;
+  max-width: 100%;
+  max-height: 100%;
+  animation: u-rotate-2af81691 1s linear infinite;
+}
+.u-loading-icon__spinner--semicircle[data-v-2af81691] {
+  border-width: 2px;
+  border-color: transparent;
+  border-top-right-radius: 100px;
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  border-style: solid;
+}
+.u-loading-icon__spinner--circle[data-v-2af81691] {
+  border-top-right-radius: 100px;
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  border-width: 2px;
+  border-top-color: #e5e5e5;
+  border-right-color: #e5e5e5;
+  border-bottom-color: #e5e5e5;
+  border-left-color: #e5e5e5;
+  border-style: solid;
+}
+.u-loading-icon--vertical[data-v-2af81691] {
+  flex-direction: column;
+}
+[data-v-2af81691]:host {
+  font-size: 0px;
+  line-height: 1;
+}
+.u-loading-icon__spinner--spinner[data-v-2af81691] {
+  animation-timing-function: steps(12);
+}
+.u-loading-icon__text[data-v-2af81691]:empty {
+  display: none;
+}
+.u-loading-icon--vertical .u-loading-icon__text[data-v-2af81691] {
+  margin: 6px 0 0;
+  color: #606266;
+}
+.u-loading-icon__dot[data-v-2af81691] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.u-loading-icon__dot[data-v-2af81691]:before {
+  display: block;
+  width: 2px;
+  height: 25%;
+  margin: 0 auto;
+  background-color: currentColor;
+  border-radius: 40%;
+  content: " ";
+}
+.u-loading-icon__dot[data-v-2af81691]:nth-of-type(1) {
+  transform: rotate(30deg);
+  opacity: 1;
+}
+.u-loading-icon__dot[data-v-2af81691]:nth-of-type(2) {
+  transform: rotate(60deg);
+  opacity: 0.9375;
+}
+.u-loading-icon__dot[data-v-2af81691]:nth-of-type(3) {
+  transform: rotate(90deg);
+  opacity: 0.875;
+}
+.u-loading-icon__dot[data-v-2af81691]:nth-of-type(4) {
+  transform: rotate(120deg);
+  opacity: 0.8125;
+}
+.u-loading-icon__dot[data-v-2af81691]:nth-of-type(5) {
+  transform: rotate(150deg);
+  opacity: 0.75;
+}
+.u-loading-icon__dot[data-v-2af81691]:nth-of-type(6) {
+  transform: rotate(180deg);
+  opacity: 0.6875;
+}
+.u-loading-icon__dot[data-v-2af81691]:nth-of-type(7) {
+  transform: rotate(210deg);
+  opacity: 0.625;
+}
+.u-loading-icon__dot[data-v-2af81691]:nth-of-type(8) {
+  transform: rotate(240deg);
+  opacity: 0.5625;
+}
+.u-loading-icon__dot[data-v-2af81691]:nth-of-type(9) {
+  transform: rotate(270deg);
+  opacity: 0.5;
+}
+.u-loading-icon__dot[data-v-2af81691]:nth-of-type(10) {
+  transform: rotate(300deg);
+  opacity: 0.4375;
+}
+.u-loading-icon__dot[data-v-2af81691]:nth-of-type(11) {
+  transform: rotate(330deg);
+  opacity: 0.375;
+}
+.u-loading-icon__dot[data-v-2af81691]:nth-of-type(12) {
+  transform: rotate(360deg);
+  opacity: 0.3125;
+}
+@keyframes u-rotate-2af81691 {
+0% {
+    transform: rotate(0deg);
+}
+to {
+    transform: rotate(1turn);
+}
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.u-empty[data-v-c8491d64],
+.u-empty__wrap[data-v-c8491d64],
+.u-tabs[data-v-c8491d64],
+.u-tabs__wrapper[data-v-c8491d64],
+.u-tabs__wrapper__scroll-view-wrapper[data-v-c8491d64],
+.u-tabs__wrapper__scroll-view[data-v-c8491d64],
+.u-tabs__wrapper__nav[data-v-c8491d64],
+.u-tabs__wrapper__nav__line[data-v-c8491d64],
+.up-empty[data-v-c8491d64],
+.up-empty__wrap[data-v-c8491d64],
+.up-tabs[data-v-c8491d64],
+.up-tabs__wrapper[data-v-c8491d64],
+.up-tabs__wrapper__scroll-view-wrapper[data-v-c8491d64],
+.up-tabs__wrapper__scroll-view[data-v-c8491d64],
+.up-tabs__wrapper__nav[data-v-c8491d64],
+.up-tabs__wrapper__nav__line[data-v-c8491d64] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+.u-upload[data-v-c8491d64] {
+
+  display: flex;
+
+  flex-direction: column;
+  flex: 1;
+}
+.u-upload__wrap[data-v-c8491d64] {
+
+  display: flex;
+
+  flex-direction: row;
+  flex-wrap: wrap;
+  flex: 1;
+}
+.u-upload__wrap__preview[data-v-c8491d64] {
+  border-radius: 2px;
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+
+  flex-direction: row;
+}
+.u-upload__wrap__preview__image[data-v-c8491d64] {
+  width: 80px;
+  height: 80px;
+}
+.u-upload__wrap__preview__other[data-v-c8491d64] {
+  width: 80px;
+  height: 80px;
+  background-color: #f2f2f2;
+  flex: 1;
+
+  display: flex;
+
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.u-upload__wrap__preview__other__text[data-v-c8491d64] {
+  font-size: 11px;
+  color: #909193;
+  margin-top: 2px;
+}
+.u-upload__deletable[data-v-c8491d64] {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: #373737;
+  height: 14px;
+  width: 14px;
+
+  display: flex;
+
+  flex-direction: row;
+  border-bottom-left-radius: 100px;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+.u-upload__deletable__icon[data-v-c8491d64] {
+  position: absolute;
+  transform: scale(0.7);
+  top: 0px;
+  right: 0px;
+}
+.u-upload__success[data-v-c8491d64] {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+
+  display: flex;
+
+  flex-direction: row;
+  border-style: solid;
+  border-top-color: transparent;
+  border-left-color: transparent;
+  border-bottom-color: #5ac725;
+  border-right-color: #5ac725;
+  border-width: 9px;
+  align-items: center;
+  justify-content: center;
+}
+.u-upload__success__icon[data-v-c8491d64] {
+  position: absolute;
+  transform: scale(0.7);
+  bottom: -10px;
+  right: -10px;
+}
+.u-upload__status[data-v-c8491d64] {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.u-upload__status__icon[data-v-c8491d64] {
+  position: relative;
+  z-index: 1;
+}
+.u-upload__status__message[data-v-c8491d64] {
+  font-size: 12px;
+  color: #FFFFFF;
+  margin-top: 5px;
+}
+.u-upload__button[data-v-c8491d64] {
+
+  display: flex;
+
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  background-color: #f4f5f7;
+  border-radius: 2px;
+  margin: 0 0px 0px 0;
+  box-sizing: border-box;
+}
+.u-upload__button__text[data-v-c8491d64] {
+  font-size: 11px;
+  color: #909193;
+  margin-top: 2px;
+}
+.u-upload__button--hover[data-v-c8491d64] {
+  background-color: #e6e7e9;
+}
+.u-upload__button--disabled[data-v-c8491d64] {
+  opacity: 0.5;
+}
+
+.container[data-v-c00ed52e]{
+	background-color: #F6F6F6;
+	padding: 0.75rem 1rem;
+	box-sizing: border-box;
+	min-height: 100vh; /* 最小高度为视口高度 */
+}
+.add[data-v-c00ed52e]{
+	width: 21.4375rem;
+	/* height: 352rpx; */
+	background: #FFFFFF;
+	padding:0 0.75rem;
+	box-sizing: border-box;
+	border-radius: 0.75rem 0.75rem 0.75rem 0.75rem;
+}
+.item[data-v-c00ed52e]{
+	padding: 0.75rem 0.75rem;
+	/* height: 88rpx; */
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	position: relative;
+	background-color: #fff;
+	border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+.up-img[data-v-c00ed52e]{
+	/* width: 686rpx; */
+	height: 10.9375rem;
+	background: #FFFFFF;
+	border-radius: 0.75rem 0.75rem 0.75rem 0.75rem;
+	padding: 0.75rem;
+	box-sizing: border-box;
+	font-size: 0.875rem;
+	color: #333333;
+}
+.add .item[data-v-c00ed52e]:last-child{
+	border-bottom-color: transparent;
+}
+.des[data-v-c00ed52e]{
+	display: block;
+}
+.des .label[data-v-c00ed52e]{
+	margin-bottom: 0.3125rem;
+}
+.up-img .label[data-v-c00ed52e]{
+	margin-bottom: 0.3125rem;
+}
+.label[data-v-c00ed52e]{
+	display: block;
+	font-size: 0.875rem;
+	color: #333333;
+	width: 6.25rem;
+}
+.change[data-v-c00ed52e]{
+   /* font-weight: 500; */
+   font-size: 0.875rem;
+   text-align: right;
+   width: 14.0625rem;
+}
+.textarea[data-v-c00ed52e]{
+	height: 4.6875rem;
+	color: #333;
+	font-size: 0.875rem;
+}
+uni-textarea[data-v-c00ed52e]{
+	width: 19.0625rem;
+}
+.up-img .button[data-v-c00ed52e]{
+	width: 100%;
+	height: 6.25rem;
+	/* background: #F6F6F6; */
+	/* border-radius: 16rpx 16rpx 16rpx 16rpx; */
+	/* border: 2rpx solid #D9D9D9; */
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-top: 0.75rem;
+}
+.up-img .jiahao[data-v-c00ed52e]{
+	width: 1.5rem;
+	height: 1.5rem;
+}
+/* .up-img .uploaded-image{
+	position: absolute;
+	width: 200rpx;
+	height: 200rpx;
+	top: 0;
+	left: 0;
+	opacity: 0;
+} */
+.uploaded-image.z-op[data-v-c00ed52e] {
+  /* opacity: 1; */
+}
+/* .u-upload__wrap__preview{
+	margin:0 !important;
+} */
+.shen-zheng .jiahao.img-op[data-v-c00ed52e]{
+	opacity: 0;
+}
+.save[data-v-c00ed52e],.del[data-v-c00ed52e]{
+	width: 21.4375rem;
+	height: 2.875rem;
+	background: #F3AC40;
+	border-radius: 6.25rem 6.25rem 6.25rem 6.25rem;
+	font-weight: bold;
+	font-size: 1rem;
+	color: #FFFFFF;
+	line-height: 2.875rem;
+	text-align: center;
+	margin-top: 1.5625rem;
+	margin-bottom: 0.625rem;
+}
+.container .del.btn[data-v-c00ed52e]{
+	margin-top: 0 !important;
+}
+.select[data-v-c00ed52e]{
+	font-size: 0.875rem;
+	color: #333;
+}

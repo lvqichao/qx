@@ -1,0 +1,29 @@
+
+.container[data-v-f15d5afe]{
+	padding: 0.75rem;
+}
+.vehicles[data-v-f15d5afe]{
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(5.15625rem, 1fr)); /* 动态列数 */
+	/* width: 686rpx; */
+	background: #FFFFFF;
+	border-radius: 0.75rem 0.75rem 0.75rem 0.75rem;
+	box-sizing: border-box;
+}
+.vehicle-item[data-v-f15d5afe]{
+	width: 5.15625rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+	font-size: 0.875rem;
+	color: #000000;
+	/* margin: 0 30rpx; */
+	margin-bottom: 0.625rem;
+	padding: 0.25rem 0;
+	box-sizing: border-box;
+}
+.vehicle-item uni-image[data-v-f15d5afe]{
+	width: 1.5rem;
+	height: 1.5rem;
+}

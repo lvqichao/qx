@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "商家认证",
+  "navigationBarBackgroundColor": "#fff",
+  "usingComponents": {
+    "up-upload": "../../uni_modules/uview-plus/components/u-upload/u-upload",
+    "up-checkbox": "../../uni_modules/uview-plus/components/u-checkbox/u-checkbox"
+  }
+}

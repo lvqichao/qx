@@ -1,0 +1,1 @@
+"use strict";const e=require("../../../../../../../common/vendor.js").computed((()=>({"r-text-ellipsis-line-height":1.6,"r-text-ellipsis-action-color":"var(--r-orange-dark)"}))),t=Object.freeze(Object.defineProperty({__proto__:null,default:e},Symbol.toStringTag,{value:"Module"}));exports.__vite_glob_0_1=t;

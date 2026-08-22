@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "商家注册",
+  "navigationStyle": "custom",
+  "navigationBarTextStyle": "white",
+  "usingComponents": {
+    "up-input": "../../uni_modules/uview-plus/components/u-input/u-input"
+  }
+}

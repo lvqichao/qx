@@ -1,0 +1,1 @@
+"use strict";const t=require("../../utils/request.js");exports.lufei=async function(e,r){return t.req("/lufei",{method:"GET",data:e||{},...r||{}})},exports.wxGetmoney=async function(e,r){return t.req("/pay/wxGetmoney",{method:"POST",data:e||{},...r||{}})},exports.wxpayproduct=async function(e,r){return t.req("/pay/wxpayproduct",{method:"POST",data:e||{},...r||{}})};

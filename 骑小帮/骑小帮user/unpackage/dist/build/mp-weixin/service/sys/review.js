@@ -1,0 +1,1 @@
+"use strict";const e=require("../../utils/request.js");exports.reviewAdd=async function(r,t){return e.req("/review/add",{method:"POST",data:r||{},...t||{}})},exports.reviewIndex=async function(r,t){return e.req("/review/index",{method:"POST",data:r||{},...t||{}})};

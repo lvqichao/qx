@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "请求救援",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "cc-my-tabbar": "../../uni_modules/cc-myTabbar/components/cc-myTabbar/cc-myTabbar",
+    "up-icon": "../../uni_modules/uview-plus/components/u-icon/u-icon"
+  }
+}

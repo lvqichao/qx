@@ -1,0 +1,1 @@
+{"version":3,"file":"yinsizhengce.js","sources":["pages/login/yinsizhengce.vue?type=page"],"sourcesContent":["import MiniProgramPage from '/Applications/EServer/www/localhost/qx/骑小帮/骑小帮user/pages/login/yinsizhengce.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AACA,GAAG,WAAW,eAAe;"}

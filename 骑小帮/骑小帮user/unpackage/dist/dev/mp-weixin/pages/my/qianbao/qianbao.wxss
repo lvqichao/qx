@@ -1,0 +1,116 @@
+
+.container.data-v-c058761c{
+	width: 750rpx;
+	background-color: #fff;
+	position: relative;
+}
+.top-bg.data-v-c058761c{
+	width: 750rpx;
+	height: 577rpx;
+	background: linear-gradient( 180deg, #FFCA79 0%, #F3AC40 100%);
+	border-radius: 0rpx 0rpx 0rpx 0rpx;
+}
+.top-bg .title.data-v-c058761c{
+	width: 100vw;
+	display: flex;
+	align-items: center;
+	text-align: center;
+	justify-content: center;
+	position: relative;
+	font-weight: bold;
+	font-size: 36rpx;
+	color: #fff;
+}
+.title .goback.data-v-c058761c{
+	position: absolute;
+	top: 50%;
+	left: 2vw;
+	transform: translate(0,-50%);
+}
+.top-bg .title view.data-v-c058761c{
+	margin: auto;
+}
+.current.data-v-c058761c{
+	margin-top: 146rpx;
+	margin-left: 24rpx;
+}
+.current .text.data-v-c058761c{
+	font-weight: bold;
+	font-size: 28rpx;
+	color: #FFFFFF;
+}
+.current .all-money.data-v-c058761c{
+	font-weight: bold;
+	font-size: 72rpx;
+	color: #FFFFFF;
+}
+.tixian.data-v-c058761c{
+	width: 702rpx;
+	height: 472rpx;
+	background: #FFFFFF;
+	box-shadow: 0rpx 4rpx 32rpx 0rpx rgba(0,0,0,0.06);
+	border-radius: 24rpx 24rpx 24rpx 24rpx;
+	margin: 0 24rpx;
+	position: absolute;
+	top: 426rpx;
+	background-color: #fff;
+	padding: 32rpx;
+	box-sizing: border-box;
+}
+.tixian .title.data-v-c058761c{
+	font-size: 28rpx;
+	color: #333333;
+	margin-bottom: 24rpx;
+}
+.tixian .money.data-v-c058761c{
+	height: 164rpx;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+.tixian .money .left.data-v-c058761c,.tixian .money .left input.data-v-c058761c{
+	font-size: 80rpx;
+	color: #333333;
+	display: flex;
+	align-items: center;
+}
+.tixian .money .left input.data-v-c058761c{
+	margin-left: 24rpx;
+	width: 400rpx;
+}
+.tixian .money .isall.data-v-c058761c{
+	font-weight: bold;
+	font-size: 28rpx;
+	color: #F3AC40;
+}
+.tixian .tips.data-v-c058761c{
+	font-size: 24rpx;
+	color: #3D9BFF;
+	margin-top: 24rpx;
+}
+.tixian .tixian-to.data-v-c058761c{
+	height: 112rpx;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-size: 28rpx;
+	color: #333333
+}
+.tixian .tixian-to image.data-v-c058761c{
+	width: 32rpx;
+	height: 32rpx;
+}
+.shenqing.data-v-c058761c{
+	width: 701rpx;
+	height: 88rpx;
+	background: #F3AC40;
+	border-radius: 200rpx 200rpx 200rpx 200rpx;
+	font-weight: bold;
+	font-size: 32rpx;
+	color: #FFFFFF;
+	line-height: 88rpx;
+	text-align: center;
+	margin-top: 402rpx;
+	margin-left: 24rpx;
+}

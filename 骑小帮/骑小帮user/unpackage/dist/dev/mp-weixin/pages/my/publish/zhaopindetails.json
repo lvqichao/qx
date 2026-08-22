@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "招聘详情",
+  "navigationBarBackgroundColor": "#fff",
+  "usingComponents": {
+    "r-text-ellipsis": "../../../uni_modules/r-text-ellipsis/components/r-text-ellipsis/r-text-ellipsis"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "救援",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "cc-my-tabbar": "../../uni_modules/cc-myTabbar/components/cc-myTabbar/cc-myTabbar",
+    "up-upload": "../../uni_modules/uview-plus/components/u-upload/u-upload"
+  }
+}

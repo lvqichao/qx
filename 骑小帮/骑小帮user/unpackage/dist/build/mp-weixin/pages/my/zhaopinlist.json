@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "招聘申请详情",
+  "usingComponents": {
+    "up-tabs": "../../uni_modules/uview-plus/components/u-tabs/u-tabs",
+    "up-icon": "../../uni_modules/uview-plus/components/u-icon/u-icon"
+  }
+}

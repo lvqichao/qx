@@ -1,0 +1,56 @@
+
+.container.data-v-7436ed13 {
+  min-height: 100vh;
+  position: relative;
+  background-color:  #F2F4F5;
+  box-sizing: border-box;
+}
+.title.data-v-7436ed13{
+	width: 100vw;
+	display: flex;
+	align-items: center;
+	text-align: center;
+	justify-content: center;
+	position: relative;
+	font-weight: bold;
+	font-size: 36rpx;
+	color: #333333;
+}
+.title .goback.data-v-7436ed13{
+	position: absolute;
+	top: 50%;
+	left: 2vw;
+	transform: translate(0,-50%);
+}
+.qiangdan.data-v-7436ed13{
+	padding: 32rpx;
+}
+.qiang-item.data-v-7436ed13{
+	background-color: #fff;
+	width: 100%;
+	border-radius: 20rpx;
+	box-sizing: border-box;
+	padding: 12rpx 24rpx 0;
+	margin-bottom: 24rpx;
+	font-size: 28rpx;
+}
+.top.data-v-7436ed13,.bottom.data-v-7436ed13,.center.data-v-7436ed13{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 8rpx 0;
+}
+.bottom.data-v-7436ed13{
+	border-top: 1px solid rgba(0,0,0,0.1);
+	font-size: 24rpx;
+	height: 50rpx;
+}
+.bottom .place.data-v-7436ed13{
+	width: 200px;
+	word-break: break-all;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 1;
+} 

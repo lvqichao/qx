@@ -1,0 +1,1 @@
+{"version":3,"file":"servicexieyi.js","sources":["pages/login/servicexieyi.vue?type=page"],"sourcesContent":["import MiniProgramPage from '/Applications/EServer/www/localhost/qx/骑小帮/骑小帮user/pages/login/servicexieyi.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;;;AACA,GAAG,WAAW,eAAe;"}

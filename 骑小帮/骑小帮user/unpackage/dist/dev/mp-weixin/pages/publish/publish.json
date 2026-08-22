@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "发布",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "cc-my-tabbar": "../../uni_modules/cc-myTabbar/components/cc-myTabbar/cc-myTabbar",
+    "up-datetime-picker": "../../uni_modules/uview-plus/components/u-datetime-picker/u-datetime-picker",
+    "up-upload": "../../uni_modules/uview-plus/components/u-upload/u-upload"
+  }
+}

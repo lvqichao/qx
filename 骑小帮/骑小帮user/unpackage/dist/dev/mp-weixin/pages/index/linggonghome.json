@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "零工之家",
+  "navigationBarBackgroundColor": "#FFFFFF",
+  "navigationBarTextStyle": "black",
+  "usingComponents": {
+    "up-tabs": "../../uni_modules/uview-plus/components/u-tabs/u-tabs"
+  }
+}

@@ -1,0 +1,140 @@
+
+.container.data-v-2d2e70e7{
+	background-color: #F6F6F6;
+	width: 750rpx;
+	min-height: 100vh;
+	padding: 24rpx 32rpx;
+	box-sizing: border-box;
+}
+.shangjia.data-v-2d2e70e7{
+	width: 686rpx;
+	height: 266rpx;
+	background-color: #fff;
+	padding: 24rpx;
+	border-radius: 24rpx;
+	margin-bottom: 24rpx;
+	box-sizing: border-box;
+}
+.shangjia-top.data-v-2d2e70e7{
+	height: 160rpx;
+	display: flex;
+	position: relative;
+	padding-bottom: 10rpx;
+	border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+.shangjia-top .left image.data-v-2d2e70e7{
+	width: 136rpx;
+	height:136rpx;
+	margin-right:16rpx;
+	border-radius: 20rpx;
+}
+.shangjia-top .right.data-v-2d2e70e7{
+	display: flex;
+	flex-direction: column;
+	align-items: start;
+	justify-content: space-between;
+	padding-bottom: 10rpx;
+}
+.shangjia-top .right .title.data-v-2d2e70e7{
+	font-weight: bold;
+	font-size: 32rpx;
+	color: #333333;
+	line-height: 38rpx;
+}
+.shangjia-top .right .pingjia.data-v-2d2e70e7{
+	font-size: 24rpx;
+	line-height: 24rpx;
+	display: flex;
+	align-items: center;
+	color: #999999;
+	margin: 10rpx 0 10rpx 0;
+}
+.shangjia-top .right .pingjia image.data-v-2d2e70e7{
+	width: 28rpx;
+	height: 28rpx;
+	margin-right: 8rpx;
+}
+.shangjia-top .right .pingjia text.data-v-2d2e70e7{
+	font-weight: bold;
+	font-size: 24rpx;
+	color: #FF8634;
+	line-height: 28rpx;
+	margin-right: 24rpx;
+}
+.shangjia-top .right .service.data-v-2d2e70e7{
+	display: flex;
+	width: 480rpx;
+	align-items: center;
+	justify-content: space-between;
+}
+.shangjia-top .right .service .left.data-v-2d2e70e7{
+	width: 480rpx;
+	word-break: break-all;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+.shangjia-top .right .service .left view.data-v-2d2e70e7{
+	padding: 0 10rpx;
+	font-weight: 500;
+	font-size: 24rpx;
+	text-align: center;
+	border-radius: 8rpx;
+	margin-right: 8rpx;
+	display: inline-block;
+}
+.shangjia-top .right .service .left text.data-v-2d2e70e7{
+	font-size: 24rpx;
+	color: #FF8634;
+	display: inline-block;
+}
+.distance.data-v-2d2e70e7{
+	width: 136rpx;
+	height: 58rpx;
+	border: 2px solid #f0f0f0;
+	border-radius: 200rpx 200rpx 200rpx 200rpx;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: absolute;
+	top: 0;
+	right: 0;
+	font-weight: 500;
+	font-size: 24rpx;
+	color: #999999;
+}
+/* .distance image{
+	width: 20rpx;
+	height: 20rpx;
+	margin:0 10rpx 0 24rpx;
+}
+.distance view{
+	font-weight: 500;
+	font-size: 24rpx;
+	color: #999999;
+} */
+.shangjia .location.data-v-2d2e70e7{
+	width: 100%;
+	height: 82rpx;
+	line-height: 82rpx;
+	font-size: 24rpx;
+	color: #333333;
+	display: flex;
+	align-items: center;
+}
+.shangjia .location text.data-v-2d2e70e7{
+	display: block;
+	word-break: break-all;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 1;
+}
+.shangjia .location image.data-v-2d2e70e7{
+	width: 28rpx;
+	height: 28rpx;
+	margin-right: 4rpx;
+}

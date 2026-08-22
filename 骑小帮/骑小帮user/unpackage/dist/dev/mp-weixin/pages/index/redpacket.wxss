@@ -1,0 +1,75 @@
+
+.page.data-v-20b4c42b { min-height: 100vh; background: #f7f7f7;
+}
+.hero.data-v-20b4c42b { position: relative; overflow: hidden; padding: calc(34rpx + var(--status-bar-height)) 28rpx 46rpx; background: linear-gradient(135deg, #ffb354 0%, #f38a24 56%, #ed6d2f 100%); color: #fff;
+}
+.hero-glow.data-v-20b4c42b { position: absolute; border-radius: 50%; background: rgba(255,255,255,.14);
+}
+.glow-one.data-v-20b4c42b { width: 260rpx; height: 260rpx; right: -70rpx; top: -100rpx;
+}
+.glow-two.data-v-20b4c42b { width: 150rpx; height: 150rpx; left: -55rpx; bottom: -75rpx;
+}
+.hero-top.data-v-20b4c42b { position: relative; display: flex; align-items: flex-start; justify-content: space-between;
+}
+.hero-left.data-v-20b4c42b { display: flex; align-items: center; min-width: 0;
+}
+.goback.data-v-20b4c42b { flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 56rpx; height: 56rpx; margin-right: 10rpx; border-radius: 50%; background: rgba(255,255,255,.16);
+}
+.hero-title.data-v-20b4c42b { font-size: 44rpx; line-height: 1.2; font-weight: 800; letter-spacing: 2rpx;
+}
+.hero-subtitle.data-v-20b4c42b { margin-top: 12rpx; font-size: 25rpx; color: rgba(255,255,255,.9);
+}
+.mine-entry.data-v-20b4c42b { margin-top: 8rpx; padding: 13rpx 20rpx; border: 1rpx solid rgba(255,255,255,.55); border-radius: 30rpx; font-size: 24rpx; background: rgba(255,255,255,.13);
+}
+.mine-entry text.data-v-20b4c42b { margin-left: 4rpx; font-size: 30rpx;
+}
+.hero-rule.data-v-20b4c42b { position: relative; margin-top: 34rpx; padding: 17rpx 22rpx; border-radius: 14rpx; background: rgba(130,49,0,.16); font-size: 24rpx;
+}
+.content.data-v-20b4c42b { padding: 28rpx 24rpx 60rpx;
+}
+.section-title.data-v-20b4c42b { display: flex; align-items: center; margin-bottom: 20rpx; color: #2f2f2f; font-size: 30rpx; font-weight: 700;
+}
+.title-mark.data-v-20b4c42b { width: 8rpx; height: 30rpx; margin-right: 12rpx; border-radius: 5rpx; background: #f3a632;
+}
+.section-count.data-v-20b4c42b { margin-left: auto; color: #a2a2a2; font-size: 23rpx; font-weight: 400;
+}
+.packet-card.data-v-20b4c42b { overflow: hidden; margin-bottom: 22rpx; background: #fff; border-radius: 22rpx; box-shadow: 0 8rpx 28rpx rgba(177,106,16,.08);
+}
+.packet-card.exhausted.data-v-20b4c42b { filter: grayscale(.45); opacity: .68;
+}
+.packet-main.data-v-20b4c42b { display: flex; align-items: center; min-height: 178rpx;
+}
+.amount-box.data-v-20b4c42b { width: 190rpx; align-self: stretch; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; background: linear-gradient(145deg, #ffb344, #f0832d);
+}
+.amount-box.shop.data-v-20b4c42b { background: linear-gradient(145deg, #ff8f67, #ed644c);
+}
+.amount.data-v-20b4c42b { font-size: 56rpx; line-height: 1; font-weight: 800;
+}
+.symbol.data-v-20b4c42b { margin-right: 3rpx; font-size: 28rpx;
+}
+.amount-desc.data-v-20b4c42b { margin-top: 15rpx; font-size: 22rpx; color: rgba(255,255,255,.9);
+}
+.packet-info.data-v-20b4c42b { flex: 1; min-width: 0; padding: 24rpx 16rpx 22rpx 24rpx;
+}
+.packet-name.data-v-20b4c42b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #333; font-size: 29rpx; font-weight: 700;
+}
+.shop-name.data-v-20b4c42b { margin-top: 6rpx; color: #e98720; font-size: 22rpx;
+}
+.tag-row.data-v-20b4c42b { display: flex; align-items: center; margin-top: 14rpx; color: #999; font-size: 21rpx;
+}
+.scope-tag.data-v-20b4c42b { margin-right: 12rpx; padding: 4rpx 10rpx; color: #e98720; background: #fff4df; border-radius: 7rpx;
+}
+.valid-time.data-v-20b4c42b { margin-top: 13rpx; color: #aaa; font-size: 21rpx;
+}
+.receive-btn.data-v-20b4c42b { flex-shrink: 0; margin-right: 20rpx; padding: 13rpx 21rpx; border-radius: 30rpx; color: #fff; background: linear-gradient(135deg, #ffb13d, #f08b2d); font-size: 24rpx; font-weight: 600;
+}
+.packet-footer.data-v-20b4c42b { padding: 14rpx 22rpx; color: #aaa; background: #fffcf7; border-top: 1rpx dashed #f0dfc6; font-size: 21rpx;
+}
+.empty-card.data-v-20b4c42b { margin-top: 40rpx; padding: 90rpx 20rpx; text-align: center; border-radius: 22rpx; background: #fff;
+}
+.empty-icon.data-v-20b4c42b { width: 92rpx; height: 92rpx; margin: 0 auto 24rpx; border-radius: 50%; line-height: 92rpx; color: #fff; background: linear-gradient(135deg, #ffc56b, #f39a35); font-size: 45rpx; font-weight: 700;
+}
+.empty-title.data-v-20b4c42b { color: #555; font-size: 28rpx; font-weight: 600;
+}
+.empty-desc.data-v-20b4c42b { margin-top: 12rpx; color: #aaa; font-size: 23rpx;
+}

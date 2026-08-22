@@ -1,0 +1,128 @@
+
+.container.data-v-46215363{
+	padding: 24rpx;
+	background-color: #f0f0f0;
+	min-height: 100vh;
+	box-sizing: border-box;
+}
+.header.data-v-46215363{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 24rpx;
+	padding: 0 8rpx;
+}
+.title.data-v-46215363{
+	font-size: 32rpx;
+	font-weight: bold;
+	color: #333;
+}
+.use-none.data-v-46215363{
+	font-size: 26rpx;
+	color: #F3AC40;
+}
+.list.data-v-46215363{
+	margin-bottom: 24rpx;
+}
+.discount-item.data-v-46215363{
+	display: flex;
+	align-items: center;
+	background: #fff;
+	border-radius: 20rpx;
+	padding: 24rpx;
+	margin-bottom: 20rpx;
+	border: 2rpx solid transparent;
+}
+.discount-item.selected.data-v-46215363{
+	border-color: #F3AC40;
+}
+.amount-box.data-v-46215363{
+	display: flex;
+	align-items: baseline;
+	justify-content: center;
+	width: 150rpx;
+	height: 96rpx;
+	line-height: 96rpx;
+	border-radius: 16rpx;
+	color: #fff;
+	font-size: 40rpx;
+	font-weight: bold;
+	background: linear-gradient(145deg, #ffb344, #f0832d);
+	flex-shrink: 0;
+}
+.amount-box.shop.data-v-46215363{
+	background: linear-gradient(145deg, #ff8f67, #ed644c);
+}
+.amount-box.platform.data-v-46215363{
+	background: linear-gradient(145deg, #4facfe, #3b7df2);
+}
+.symbol.data-v-46215363{
+	font-size: 24rpx;
+}
+.info.data-v-46215363{
+	flex: 1;
+	min-width: 0;
+	margin-left: 20rpx;
+}
+.name.data-v-46215363{
+	font-size: 28rpx;
+	color: #333;
+	font-weight: 600;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.meta.data-v-46215363{
+	margin-top: 10rpx;
+	font-size: 22rpx;
+	color: #999;
+}
+.tag.data-v-46215363{
+	display: inline-block;
+	margin-right: 10rpx;
+	padding: 3rpx 10rpx;
+	border-radius: 7rpx;
+	color: #e98720;
+	background: #fff4df;
+	font-size: 20rpx;
+}
+.tag.shop.data-v-46215363{
+	color: #ed644c;
+	background: #ffefea;
+}
+.tag.platform.data-v-46215363{
+	color: #3b7df2;
+	background: #eaf2ff;
+}
+.radio.data-v-46215363{
+	width: 34rpx;
+	height: 34rpx;
+	border-radius: 50%;
+	border: 3rpx solid #ddd;
+	flex-shrink: 0;
+	margin-left: 16rpx;
+	box-sizing: border-box;
+}
+.radio.checked.data-v-46215363{
+	border-color: #F3AC40;
+	background: #F3AC40;
+	box-shadow: inset 0 0 0 6rpx #fff;
+}
+.empty.data-v-46215363{
+	padding: 120rpx 20rpx;
+	text-align: center;
+	color: #aaa;
+	font-size: 26rpx;
+	background: #fff;
+	border-radius: 20rpx;
+}
+.confirm-btn.data-v-46215363{
+	margin: 90rpx 0 40rpx;
+	color: #fff;
+	border-radius: 40rpx;
+	background-color: #F3AC40;
+	font-size: 32rpx;
+	text-align: center;
+	padding: 24rpx 0;
+	font-weight: bold;
+}

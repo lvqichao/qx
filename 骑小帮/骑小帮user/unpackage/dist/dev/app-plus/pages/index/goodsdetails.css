@@ -1,0 +1,787 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.u-empty[data-v-ac70166d],
+.u-empty__wrap[data-v-ac70166d],
+.u-tabs[data-v-ac70166d],
+.u-tabs__wrapper[data-v-ac70166d],
+.u-tabs__wrapper__scroll-view-wrapper[data-v-ac70166d],
+.u-tabs__wrapper__scroll-view[data-v-ac70166d],
+.u-tabs__wrapper__nav[data-v-ac70166d],
+.u-tabs__wrapper__nav__line[data-v-ac70166d],
+.up-empty[data-v-ac70166d],
+.up-empty__wrap[data-v-ac70166d],
+.up-tabs[data-v-ac70166d],
+.up-tabs__wrapper[data-v-ac70166d],
+.up-tabs__wrapper__scroll-view-wrapper[data-v-ac70166d],
+.up-tabs__wrapper__scroll-view[data-v-ac70166d],
+.up-tabs__wrapper__nav[data-v-ac70166d],
+.up-tabs__wrapper__nav__line[data-v-ac70166d] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+@font-face {
+  font-family: "uicon-iconfont";
+  src: url("https://at.alicdn.com/t/font_2225171_8kdcwk4po24.ttf") format("truetype");
+}
+.u-icon[data-v-ac70166d] {
+  display: flex;
+  align-items: center;
+}
+.u-icon--left[data-v-ac70166d] {
+  flex-direction: row-reverse;
+  align-items: center;
+}
+.u-icon--right[data-v-ac70166d] {
+  flex-direction: row;
+  align-items: center;
+}
+.u-icon--top[data-v-ac70166d] {
+  flex-direction: column-reverse;
+  justify-content: center;
+}
+.u-icon--bottom[data-v-ac70166d] {
+  flex-direction: column;
+  justify-content: center;
+}
+.u-icon__icon[data-v-ac70166d] {
+  font-family: uicon-iconfont;
+  position: relative;
+
+  display: flex;
+
+  flex-direction: row;
+  align-items: center;
+}
+.u-icon__icon--primary[data-v-ac70166d] {
+  color: #3c9cff;
+}
+.u-icon__icon--success[data-v-ac70166d] {
+  color: #5ac725;
+}
+.u-icon__icon--error[data-v-ac70166d] {
+  color: #f56c6c;
+}
+.u-icon__icon--warning[data-v-ac70166d] {
+  color: #f9ae3d;
+}
+.u-icon__icon--info[data-v-ac70166d] {
+  color: #909399;
+}
+.u-icon__img[data-v-ac70166d] {
+  height: auto;
+  will-change: transform;
+}
+.u-icon__label[data-v-ac70166d] {
+  line-height: 1;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.u-empty[data-v-5cec8177],
+.u-empty__wrap[data-v-5cec8177],
+.u-tabs[data-v-5cec8177],
+.u-tabs__wrapper[data-v-5cec8177],
+.u-tabs__wrapper__scroll-view-wrapper[data-v-5cec8177],
+.u-tabs__wrapper__scroll-view[data-v-5cec8177],
+.u-tabs__wrapper__nav[data-v-5cec8177],
+.u-tabs__wrapper__nav__line[data-v-5cec8177],
+.up-empty[data-v-5cec8177],
+.up-empty__wrap[data-v-5cec8177],
+.up-tabs[data-v-5cec8177],
+.up-tabs__wrapper[data-v-5cec8177],
+.up-tabs__wrapper__scroll-view-wrapper[data-v-5cec8177],
+.up-tabs__wrapper__scroll-view[data-v-5cec8177],
+.up-tabs__wrapper__nav[data-v-5cec8177],
+.up-tabs__wrapper__nav__line[data-v-5cec8177] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+
+/**
+ * vue版本动画内置的动画模式有如下：
+ * fade：淡入
+ * zoom：缩放
+ * fade-zoom：缩放淡入
+ * fade-up：上滑淡入
+ * fade-down：下滑淡入
+ * fade-left：左滑淡入
+ * fade-right：右滑淡入
+ * slide-up：上滑进入
+ * slide-down：下滑进入
+ * slide-left：左滑进入
+ * slide-right：右滑进入
+ */
+.u-fade-enter-active[data-v-5cec8177],
+.u-fade-leave-active[data-v-5cec8177] {
+  transition-property: opacity;
+}
+.u-fade-enter[data-v-5cec8177],
+.u-fade-leave-to[data-v-5cec8177] {
+  opacity: 0;
+}
+.u-fade-zoom-enter[data-v-5cec8177],
+.u-fade-zoom-leave-to[data-v-5cec8177] {
+  transform: scale(0.95);
+  opacity: 0;
+}
+.u-fade-zoom-enter-active[data-v-5cec8177],
+.u-fade-zoom-leave-active[data-v-5cec8177] {
+  transition-property: transform, opacity;
+}
+.u-fade-down-enter-active[data-v-5cec8177],
+.u-fade-down-leave-active[data-v-5cec8177],
+.u-fade-left-enter-active[data-v-5cec8177],
+.u-fade-left-leave-active[data-v-5cec8177],
+.u-fade-right-enter-active[data-v-5cec8177],
+.u-fade-right-leave-active[data-v-5cec8177],
+.u-fade-up-enter-active[data-v-5cec8177],
+.u-fade-up-leave-active[data-v-5cec8177] {
+  transition-property: opacity, transform;
+}
+.u-fade-up-enter[data-v-5cec8177],
+.u-fade-up-leave-to[data-v-5cec8177] {
+  transform: translate3d(0, 100%, 0);
+  opacity: 0;
+}
+.u-fade-down-enter[data-v-5cec8177],
+.u-fade-down-leave-to[data-v-5cec8177] {
+  transform: translate3d(0, -100%, 0);
+  opacity: 0;
+}
+.u-fade-left-enter[data-v-5cec8177],
+.u-fade-left-leave-to[data-v-5cec8177] {
+  transform: translate3d(-100%, 0, 0);
+  opacity: 0;
+}
+.u-fade-right-enter[data-v-5cec8177],
+.u-fade-right-leave-to[data-v-5cec8177] {
+  transform: translate3d(100%, 0, 0);
+  opacity: 0;
+}
+.u-slide-down-enter-active[data-v-5cec8177],
+.u-slide-down-leave-active[data-v-5cec8177],
+.u-slide-left-enter-active[data-v-5cec8177],
+.u-slide-left-leave-active[data-v-5cec8177],
+.u-slide-right-enter-active[data-v-5cec8177],
+.u-slide-right-leave-active[data-v-5cec8177],
+.u-slide-up-enter-active[data-v-5cec8177],
+.u-slide-up-leave-active[data-v-5cec8177] {
+  transition-property: transform;
+}
+.u-slide-up-enter[data-v-5cec8177],
+.u-slide-up-leave-to[data-v-5cec8177] {
+  transform: translate3d(0, 100%, 0);
+}
+.u-slide-down-enter[data-v-5cec8177],
+.u-slide-down-leave-to[data-v-5cec8177] {
+  transform: translate3d(0, -100%, 0);
+}
+.u-slide-left-enter[data-v-5cec8177],
+.u-slide-left-leave-to[data-v-5cec8177] {
+  transform: translate3d(-100%, 0, 0);
+}
+.u-slide-right-enter[data-v-5cec8177],
+.u-slide-right-leave-to[data-v-5cec8177] {
+  transform: translate3d(100%, 0, 0);
+}
+.u-zoom-enter-active[data-v-5cec8177],
+.u-zoom-leave-active[data-v-5cec8177] {
+  transition-property: transform;
+}
+.u-zoom-enter[data-v-5cec8177],
+.u-zoom-leave-to[data-v-5cec8177] {
+  transform: scale(0.95);
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.u-empty[data-v-9112bed9],
+.u-empty__wrap[data-v-9112bed9],
+.u-tabs[data-v-9112bed9],
+.u-tabs__wrapper[data-v-9112bed9],
+.u-tabs__wrapper__scroll-view-wrapper[data-v-9112bed9],
+.u-tabs__wrapper__scroll-view[data-v-9112bed9],
+.u-tabs__wrapper__nav[data-v-9112bed9],
+.u-tabs__wrapper__nav__line[data-v-9112bed9],
+.up-empty[data-v-9112bed9],
+.up-empty__wrap[data-v-9112bed9],
+.up-tabs[data-v-9112bed9],
+.up-tabs__wrapper[data-v-9112bed9],
+.up-tabs__wrapper__scroll-view-wrapper[data-v-9112bed9],
+.up-tabs__wrapper__scroll-view[data-v-9112bed9],
+.up-tabs__wrapper__nav[data-v-9112bed9],
+.up-tabs__wrapper__nav__line[data-v-9112bed9] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+.u-overlay[data-v-9112bed9] {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.u-status-bar[data-v-eb8e0cdd] {
+  width: 100%;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.u-safe-bottom[data-v-f3d22cfe] {
+  width: 100%;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.u-empty[data-v-05c24e9b],
+.u-empty__wrap[data-v-05c24e9b],
+.u-tabs[data-v-05c24e9b],
+.u-tabs__wrapper[data-v-05c24e9b],
+.u-tabs__wrapper__scroll-view-wrapper[data-v-05c24e9b],
+.u-tabs__wrapper__scroll-view[data-v-05c24e9b],
+.u-tabs__wrapper__nav[data-v-05c24e9b],
+.u-tabs__wrapper__nav__line[data-v-05c24e9b],
+.up-empty[data-v-05c24e9b],
+.up-empty__wrap[data-v-05c24e9b],
+.up-tabs[data-v-05c24e9b],
+.up-tabs__wrapper[data-v-05c24e9b],
+.up-tabs__wrapper__scroll-view-wrapper[data-v-05c24e9b],
+.up-tabs__wrapper__scroll-view[data-v-05c24e9b],
+.up-tabs__wrapper__nav[data-v-05c24e9b],
+.up-tabs__wrapper__nav__line[data-v-05c24e9b] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+.u-popup[data-v-05c24e9b] {
+  flex: 1;
+}
+.u-popup__content[data-v-05c24e9b] {
+  background-color: #fff;
+  position: relative;
+}
+.u-popup__content--round-top[data-v-05c24e9b] {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.u-popup__content--round-left[data-v-05c24e9b] {
+  border-top-left-radius: 0;
+  border-top-right-radius: 10px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 10px;
+}
+.u-popup__content--round-right[data-v-05c24e9b] {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 0;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 0;
+}
+.u-popup__content--round-bottom[data-v-05c24e9b] {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.u-popup__content--round-center[data-v-05c24e9b] {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.u-popup__content__close[data-v-05c24e9b] {
+  position: absolute;
+}
+.u-popup__content__close--hover[data-v-05c24e9b] {
+  opacity: 0.4;
+}
+.u-popup__content__close--top-left[data-v-05c24e9b] {
+  top: 15px;
+  left: 15px;
+}
+.u-popup__content__close--top-right[data-v-05c24e9b] {
+  top: 15px;
+  right: 15px;
+}
+.u-popup__content__close--bottom-left[data-v-05c24e9b] {
+  bottom: 15px;
+  left: 15px;
+}
+.u-popup__content__close--bottom-right[data-v-05c24e9b] {
+  right: 15px;
+  bottom: 15px;
+}
+
+.container[data-v-9b779a34]{
+	width: 23.4375rem;
+	min-height:100vh ;
+	background-color: #F5F5F7;
+	padding-bottom: 1.25rem;
+	box-sizing: border-box;
+	position: relative;
+	font-family: PingFang SC, PingFang SC;
+}
+.con-top[data-v-9b779a34]{
+	position: absolute;
+	display: flex;
+	align-items: center;
+	z-index: 10;
+}
+.titles[data-v-9b779a34]{
+	width: 1.65625rem;
+	height: 1.65625rem;
+	background-color: rgba(0,0,0,0.4);
+	border-radius: 0.46875rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-left: 2vw;
+	/* transform: translate(0,-50%); */
+	/* z-index: 10; */
+}
+.content[data-v-9b779a34]{
+	padding: 1rem;
+}
+.top-swiper[data-v-9b779a34]{
+	width: 100%;
+	height: 20.3125rem;
+	margin: auto;
+	position: relative;
+}
+.top-swiper .swiper[data-v-9b779a34]{
+	width: 100%;
+	height: 20.3125rem;
+}
+.swiper .img[data-v-9b779a34]{
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.header-bg[data-v-9b779a34] {
+ width: 100%;
+ height: 20.3125rem;
+  object-fit: cover;
+}
+.custom-indicator[data-v-9b779a34] {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  bottom: 0.78125rem;
+  left: 50%;
+  transform: translate(-50%);
+}
+.indicator-dot[data-v-9b779a34] {
+  width: 1.375rem;
+  height: 0.25rem;
+  background: rgba(243,172,64,0.5);  /* 未选中时的颜色 */
+  border-radius: 6.25rem;
+  margin: 0 0.125rem;
+  transition: background-color 0.3s;
+}
+.indicator-dot.active[data-v-9b779a34] {
+  background-color: #F3AC40;  /* 选中时的颜色 */
+  width: 1.375rem;  /* 选中时的宽度 */
+}
+.price[data-v-9b779a34]{
+	width: 21.4375rem;
+	height: 5.5rem;
+	background: #FFFFFF;
+	border-radius: 0.75rem 0.75rem 0.75rem 0.75rem;
+	margin: 0.0625rem 0 0.75rem 0;
+	padding: 1rem;
+	box-sizing: border-box;
+}
+.price .num[data-v-9b779a34]{
+	font-weight: bold;
+	font-size: 1.5rem;
+	color: #F3AC40;
+}
+.price .name[data-v-9b779a34]{
+	font-weight: bold;
+	font-size: 1rem;
+	color: #333333;
+}
+.baozhang[data-v-9b779a34]{
+	width: 21.4375rem;
+	/* height: 188rpx; */
+	background: #FFFFFF;
+	padding: 0.75rem 1rem;
+	box-sizing: border-box;
+	border-radius: 0.75rem 0.75rem 0.75rem 0.75rem;
+	margin-bottom: 0.75rem;
+}
+.baozhang .top[data-v-9b779a34],.baozhang .bottom[data-v-9b779a34]{
+	display: flex;
+	align-items: center;
+}
+.baozhang .top[data-v-9b779a34]{
+	height: 3rem;
+	/* border-bottom: 1px solid rgba(0,0,0,0.1); */
+}
+.baozhang .top .lv[data-v-9b779a34]{
+	width: 2.03125rem;
+	height: 1.25rem;
+	background: #5DC756;
+	border-radius: 0.25rem 0.25rem 0.25rem 0.25rem;
+	font-weight: 500;
+	font-size: 0.75rem;
+	color: #FFFFFF;
+	line-height: 1.25rem;
+	text-align: center;
+	margin-right: 0.5rem;
+}
+.baozhang .top .baoitems[data-v-9b779a34]{
+	width: 16.5625rem;
+	max-height: 3rem;
+	font-weight: 500;
+	font-size: 0.875rem;
+	color: #333333;
+	display: flex;
+	flex-wrap: wrap;
+}
+.baozhang .top .baoitems uni-view[data-v-9b779a34]{
+	margin-right: 0.375rem;
+}
+.baozhang .bottom[data-v-9b779a34]{
+	height: 2.125rem;
+	justify-content: space-between;
+	font-weight: 500;
+	font-size: 0.875rem;
+	color: #333333;
+}
+.baozhang .bottom .lookmore[data-v-9b779a34]{
+	font-size: 0.875rem;
+	color: #999999;
+	display: flex;
+	align-items: center;
+}
+.baozhang .bottom .lookmore uni-image[data-v-9b779a34]{
+	width: 1.25rem;
+	height: 1.25rem;
+}
+.location[data-v-9b779a34]{
+	width: 21.4375rem;
+	height: 4.75rem;
+	background: #FFFFFF;
+	border-radius: 0.75rem 0.75rem 0.75rem 0.75rem;
+	padding: 1rem;
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.location .left[data-v-9b779a34]{
+	display: flex;
+	align-items: center;
+}
+.location .left .qi[data-v-9b779a34]{
+	width: 2.75rem;
+	height: 2.75rem;
+	margin-right: 0.5rem;
+	border-radius: 0.5rem;
+}
+.location .left .local[data-v-9b779a34]{
+	height: 2.75rem;
+	font-weight: bold;
+	font-size: 1rem;
+	color: #333333;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+.location .left .local .dingwei[data-v-9b779a34]{
+	font-weight: 400;
+	font-size: 0.75rem;
+	color: #333333;
+	display: flex;
+	align-items: center;
+}
+.location .left .local .dingwei uni-text[data-v-9b779a34]{
+	display: block;
+	width: 12.34375rem;
+	word-break: break-all;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 1;
+}
+.location .left .local .dingwei uni-image[data-v-9b779a34]{
+	width: 1.09375rem;
+	height: 1.125rem;
+	margin-right: 0.15625rem;
+}
+.location .right uni-image[data-v-9b779a34]{
+	width: 2rem;
+	height: 2rem;
+}
+.detail-content .title[data-v-9b779a34]{
+	font-weight: bold;
+	font-size: 1rem;
+	color: #333333;
+	margin: 1.5rem auto;
+	text-align: center;
+}
+.detail-content .imgdetails uni-image[data-v-9b779a34]{
+	width: 21.4375rem;
+	/* height: 1218rpx; */
+	border-radius: 0.75rem 0.75rem 0.75rem 0.75rem;
+	margin-bottom: 0.75rem;
+}
+.miaoshu[data-v-9b779a34]{
+	width: 21.4375rem;
+	/* height: 782rpx; */
+	background: #FFFFFF;
+	padding: 1rem;
+	box-sizing: border-box;
+	font-size: 1rem;
+	color: #000000;
+	white-space: pre-line;
+	border-radius: 0.75rem 0.75rem 0.75rem 0.75rem;
+	line-height: 1.5rem;
+}
+.phonezixun[data-v-9b779a34]{
+	width: 21.4375rem;
+	height: 2.875rem;
+	background: #F3AC40;
+	border-radius: 6.25rem 6.25rem 6.25rem 6.25rem;
+	font-weight: bold;
+	font-size: 1rem;
+	color: #FFFFFF;
+	margin-top: 2.25rem;
+	line-height: 2.875rem;
+	text-align: center;
+}
+/* 遮罩层 */
+.popup[data-v-9b779a34]{
+	width: 23.4375rem;
+	/* height: 752rpx; */
+	background: #FFFFFF;
+	border-radius: 1rem 1rem 0 0;
+	padding: 0.75rem;
+	box-sizing: border-box;
+}
+.popup .popup-top[data-v-9b779a34]{
+	display: flex;
+	width: 100%;
+	height: 4.25rem;
+}
+.popup .popup-top .popup-img[data-v-9b779a34]{
+	width: 4.25rem;
+	height: 4.25rem;
+	border-radius: 0.75rem 0.75rem 0.75rem 0.75rem;
+	margin-right: 0.75rem;
+}
+.popup .popup-top .popup-price[data-v-9b779a34]{
+	font-weight: bold;
+	font-size: 1.5rem;
+	color: #F3AC40;
+}
+.popup-result[data-v-9b779a34]{
+	font-size: 0.875rem;
+	color: #333333;
+	margin-top: 0.5rem;
+}
+.popup-list[data-v-9b779a34]{
+	margin-top: 2.25rem;
+	margin-bottom: 1rem;
+	font-size: 0.875rem;
+	color: #333333;
+}
+.popup-list .tong[data-v-9b779a34]{
+	display: flex;
+	align-items: center;
+	margin: 1rem 0 2.25rem 0;
+}
+.popup-list .tong uni-view[data-v-9b779a34]{
+	height: 1.5625rem;
+	border: 0.03125rem solid transparent;
+	border-radius: 0.25rem;
+	margin-right: 0.75rem;
+	line-height: 1.5625rem;
+	text-align: center;
+}
+.popup-list .yanse uni-view[data-v-9b779a34]{
+	width: 3.25rem;
+}
+.popup-list .tong .tong-item[data-v-9b779a34]{
+	color: #333333 ;
+	background: rgba(153,153,153,0.1);
+}
+.popup-list .tong .active[data-v-9b779a34]{
+	color: #F3AC40 ;
+	background: rgba(243,172,64,0.1);
+	border: 0.03125rem solid rgba(243,172,64,0.5);
+}
+.popup-list .guige uni-view[data-v-9b779a34]{
+	width: 2.375rem;
+}
+.xiadan[data-v-9b779a34]{
+	width: 21.4375rem;
+	height: 2.875rem;
+	background: #F3AC40;
+	border-radius: 6.25rem 6.25rem 6.25rem 6.25rem;
+	font-weight: bold;
+	font-size: 1rem;
+	color: #FFFFFF;
+	line-height: 2.875rem
+}

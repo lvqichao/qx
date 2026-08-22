@@ -1,0 +1,1 @@
+"use strict";const t=require("../../utils/request.js");exports.wxpay=async function(r,e){return t.req("/pay/wxpay",{method:"POST",data:r||{},...e||{}})},exports.wxpayproduct=async function(r,e){return t.req("/pay/wxpayproduct",{method:"POST",data:r||{},...e||{}})};
